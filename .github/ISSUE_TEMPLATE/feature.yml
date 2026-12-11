@@ -5,16 +5,40 @@ labels: [enhancement, needs-triage]
 body:
   - type: textarea
     id: problem
-    attributes: { label: Problem, description: What is hard or error-prone today? }
-    validations: { required: true }
+    attributes:
+      label: Problem
+      description: "What is hard or error-prone today? Real scripts and links to Stack Overflow questions help."
+    validations:
+      required: true
   - type: textarea
     id: proposal
-    attributes: { label: Proposed outcome, description: Describe behavior rather than an implementation. }
-    validations: { required: true }
+    attributes:
+      label: Proposed outcome
+      description: "Describe the behavior you want rather than an implementation. For a new inspection, include the message you would expect."
+    validations:
+      required: true
   - type: dropdown
     id: area
-    attributes: { label: Area, options: [Editor, Inspections, Navigation and refactoring, Documentation and completion, Run configuration, Integrations, Marketplace] }
-    validations: { required: true }
+    attributes:
+      label: Area
+      options:
+        - Editor (highlighting, folding, structure)
+        - Inspections and quick fixes
+        - Navigation and refactoring
+        - Quick documentation and completion
+        - Run configuration
+        - Integrations
+        - Other
+    validations:
+      required: true
   - type: textarea
     id: sample
-    attributes: { label: Representative script, render: batch }
+    attributes:
+      label: Representative script
+      render: batch
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to implement this myself (see CONTRIBUTING.md).
