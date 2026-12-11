@@ -1,5 +1,10 @@
 # Batch & CMD Script Support (GMM) for JetBrains IDEs
 
+[![JetBrains Plugin](https://img.shields.io/jetbrains/plugin/v/37277?logo=jetbrains)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/37277)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-)
+[![Build](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml/badge.svg)](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml)
+[![License](https://img.shields.io/github/license/JuanTorchia/gmm-batch-jetbrains)](LICENSE)
+
 Windows Batch (`.bat`) and CMD (`.cmd`) language support for IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion, GoLand, PhpStorm and every other JetBrains IDE. Free and open source (MIT): every feature is included, with no paid tier.
 
 The two most downloaded Batch plugins on the Marketplace (4.3 million downloads together) stopped receiving updates in 2015 and 2021. This plugin starts from what users asked them for, and from what changed in Windows since then: Windows Terminal, UTF-8 everywhere, the removal of WMIC and the *BatBadBut* command-injection class.
@@ -8,7 +13,7 @@ The two most downloaded Batch plugins on the Marketplace (4.3 million downloads 
 
 ## Install
 
-- [JetBrains Marketplace](https://plugins.jetbrains.com/search?search=Batch%20CMD%20GMM) — open **Settings › Plugins › Marketplace** and search for **Batch & CMD Script Support (GMM)**.
+- [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-) — open **Settings › Plugins › Marketplace** and search for **Batch & CMD Script Support (GMM)**.
 - [GMM Hub product page](https://gmmhub.net/products/batch-cmd-jetbrains?utm_source=github&utm_medium=readme&utm_campaign=batch-jetbrains).
 
 Requires a JetBrains IDE based on build **261 (2026.1) or newer**. Editing, navigation and inspections work on Windows, macOS and Linux; running scripts needs Windows.
