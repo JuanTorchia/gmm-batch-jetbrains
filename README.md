@@ -2,8 +2,12 @@
 
 [![JetBrains Plugin](https://img.shields.io/jetbrains/plugin/v/37277?logo=jetbrains)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/37277)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/37277)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-/reviews)
 [![Build](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml/badge.svg)](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml)
+[![CodeQL](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/codeql.yml/badge.svg)](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/codeql.yml)
 [![License](https://img.shields.io/github/license/JuanTorchia/gmm-batch-jetbrains)](LICENSE)
+
+**Catch the `cmd.exe` traps before they bite:** delayed expansion, missing `call`, `goto` to a label that does not exist, `set /p` command injection and more, with quick fixes, in every JetBrains IDE.
 
 Windows Batch (`.bat`) and CMD (`.cmd`) language support for IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion, GoLand, PhpStorm and every other JetBrains IDE. Free and open source (MIT): every feature is included, with no paid tier.
 
@@ -13,10 +17,20 @@ The two most downloaded Batch plugins on the Marketplace (4.3 million downloads 
 
 ## Install
 
-- [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-) — open **Settings › Plugins › Marketplace** and search for **Batch & CMD Script Support (GMM)**.
-- [GMM Hub product page](https://gmmhub.net/products/batch-cmd-jetbrains?utm_source=github&utm_medium=readme&utm_campaign=batch-jetbrains).
+- **From the IDE**: open **Settings › Plugins › Marketplace**, search for **Batch & CMD Script Support (GMM)** and click **Install**.
+- **From the web**: [JetBrains Marketplace, plugin 37277](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-) (use **Install to IDE**).
+- **From disk**: download the ZIP from [GitHub Releases](https://github.com/JuanTorchia/gmm-batch-jetbrains/releases) and use **Settings › Plugins › ⚙ › Install Plugin from Disk**.
 
-Requires a JetBrains IDE based on build **261 (2026.1) or newer**. Editing, navigation and inspections work on Windows, macOS and Linux; running scripts needs Windows.
+More about the product: [GMM Hub product page](https://gmmhub.net/products/batch-cmd-jetbrains?utm_source=github&utm_medium=readme&utm_campaign=batch-jetbrains).
+
+## Compatibility
+
+| | |
+|---|---|
+| IDEs | Every JetBrains IDE: IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion, GoLand, PhpStorm, RubyMine, DataGrip and the others built on the IntelliJ Platform |
+| IDE versions | Build **261 (2026.1) or newer**; each release is checked with the JetBrains Plugin Verifier against IntelliJ IDEA 2026.1, 2026.2 and 2026.3 and PyCharm 2026.3 |
+| Operating systems | Editing, navigation and inspections on Windows, macOS and Linux; running scripts needs Windows |
+| File types | `.bat` and `.cmd` |
 
 ## Features
 
@@ -102,10 +116,20 @@ A script without `setlocal` shares its caller's environment, including delayed e
 
 A native lexer and parser run in every JetBrains IDE without Node.js or another runtime, and give the platform features a language server cannot provide consistently: rename with preview, find usages, structure view, folding and inspections with quick fixes. The research behind the feature set is in [`docs/RESEARCH.md`](docs/RESEARCH.md).
 
-## Build
+## Contributing
+
+Contributions are welcome, from a false-positive report to a new inspection.
+
+- Start with an issue labelled [`good first issue`](https://github.com/JuanTorchia/gmm-batch-jetbrains/labels/good%20first%20issue) or [`help wanted`](https://github.com/JuanTorchia/gmm-batch-jetbrains/labels/help%20wanted).
+- [CONTRIBUTING.md](CONTRIBUTING.md) explains the setup (JDK 21, `./gradlew runIde`, tests, the real-world corpus, the Plugin Verifier), the project layout and how to add an inspection or a quick documentation entry step by step.
+- Questions and ideas go to [Discussions](https://github.com/JuanTorchia/gmm-batch-jetbrains/discussions); see [SUPPORT.md](SUPPORT.md) for where to report what.
+- Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+- Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ```sh
 ./gradlew test buildPlugin verifyPlugin --no-daemon
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under the [MIT License](LICENSE). Part of [GMM Hub](https://gmmhub.net).
+## License
+
+[MIT](LICENSE). Part of [GMM Hub](https://gmmhub.net).
