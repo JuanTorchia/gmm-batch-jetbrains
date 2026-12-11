@@ -1,0 +1,75 @@
+name: False positive
+description: An inspection reports a problem in a script that is correct.
+title: "[False positive]: "
+labels: [false-positive, inspection, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. False positives matter: every finding on the real-world corpus is reviewed by hand, and a minimal sample usually becomes a regression test.
+        If the inspection is right but its message is unclear, say so too.
+  - type: dropdown
+    id: inspection
+    attributes:
+      label: Inspection
+      options:
+        - Label does not exist
+        - Unused label
+        - Duplicate label
+        - "!VAR! without delayed expansion"
+        - "%VAR% read in the block that sets it"
+        - Loop variable with a single %
+        - Spaces around = in set
+        - "::-comment that breaks a block"
+        - Batch file started without call
+        - User input expanded with %VAR%
+        - Deprecated Windows tool
+        - Variable that looks like a typo
+        - Unquoted comparison
+        - LF line endings
+        - Encoding pitfalls
+        - Blinter finding
+        - Other or not sure
+    validations:
+      required: true
+  - type: input
+    id: message
+    attributes:
+      label: Message shown
+      description: "Copy the text of the warning from the editor or the Problems tool window."
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal script
+      description: "The smallest script that still shows the warning. Remove secrets, internal paths and hostnames."
+      render: batch
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why the script is correct
+      description: "What cmd.exe actually does when the script runs, ideally with the output you got."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: ide
+    attributes:
+      label: IDE and build
+      placeholder: "IntelliJ IDEA 2026.1.4, build 261.x"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source (optional)
+      description: "If the script comes from a public, permissively licensed repository, link it; it may be added to the test corpus."
