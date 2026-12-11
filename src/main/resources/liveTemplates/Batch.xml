@@ -1,0 +1,95 @@
+<templateSet group="Batch/CMD">
+  <template name="header" value='@echo off&#10;setlocal EnableExtensions&#10;pushd "%~dp0"&#10;&#10;$END$&#10;&#10;popd&#10;endlocal&#10;exit /b 0' description="Script header: echo off, local scope, run from the script folder" toReformat="false" toShortenFQNames="false">
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="forf" value='for /f "usebackq delims=" %%$VAR$ in (`$COMMAND$`) do (&#10;    $END$&#10;)' description="Loop over the lines of a command's output" toReformat="false" toShortenFQNames="false">
+    <variable name="VAR" expression="" defaultValue='"a"' alwaysStopAt="true"/>
+    <variable name="COMMAND" expression="" defaultValue='"dir /b"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="forfile" value='for /f "usebackq tokens=* delims=" %%$VAR$ in ("$FILE$") do (&#10;    $END$&#10;)' description="Loop over the lines of a file" toReformat="false" toShortenFQNames="false">
+    <variable name="VAR" expression="" defaultValue='"l"' alwaysStopAt="true"/>
+    <variable name="FILE" expression="" defaultValue='"input.txt"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="forin" value="for %%$VAR$ in ($PATTERN$) do (&#10;    echo %%~nx$VAR$&#10;    $END$&#10;)" description="Loop over files matching a pattern" toReformat="false" toShortenFQNames="false">
+    <variable name="VAR" expression="" defaultValue='"f"' alwaysStopAt="true"/>
+    <variable name="PATTERN" expression="" defaultValue='"*.txt"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="forr" value='for /r "$ROOT$" %%$VAR$ in ($PATTERN$) do (&#10;    $END$&#10;)' description="Loop over files in a folder tree" toReformat="false" toShortenFQNames="false">
+    <variable name="ROOT" expression="" defaultValue='"%~dp0"' alwaysStopAt="true"/>
+    <variable name="VAR" expression="" defaultValue='"f"' alwaysStopAt="true"/>
+    <variable name="PATTERN" expression="" defaultValue='"*"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="forl" value="for /l %%$VAR$ in ($START$,1,$END_VALUE$) do (&#10;    $END$&#10;)" description="Loop over a number range" toReformat="false" toShortenFQNames="false">
+    <variable name="VAR" expression="" defaultValue='"i"' alwaysStopAt="true"/>
+    <variable name="START" expression="" defaultValue='"1"' alwaysStopAt="true"/>
+    <variable name="END_VALUE" expression="" defaultValue='"10"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="iferr" value="if errorlevel 1 (&#10;    echo $MESSAGE$ 1&gt;&amp;2&#10;    exit /b %ERRORLEVEL%&#10;)$END$" description="Stop when the last command failed" toReformat="false" toShortenFQNames="false">
+    <variable name="MESSAGE" expression="" defaultValue='"Failed"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="ifexist" value='if exist "$PATH$" (&#10;    $END$&#10;) else (&#10;    &#10;)' description="Run code when a file or folder exists" toReformat="false" toShortenFQNames="false">
+    <variable name="PATH" expression="" defaultValue='"file.txt"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="sub" value=":$NAME$&#10;rem Usage: call :$NAME$ arg1&#10;setlocal&#10;$END$&#10;endlocal &amp; exit /b 0" description="Subroutine called with call :name" toReformat="false" toShortenFQNames="false">
+    <variable name="NAME" expression="" defaultValue='"subroutine"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="args" value=':parse_args&#10;if "%~1"=="" goto :args_done&#10;if /i "%~1"=="/$FLAG$" (&#10;    set "$VAR$=1"&#10;) else (&#10;    echo Unknown argument: %~1 1&gt;&amp;2&#10;    exit /b 2&#10;)&#10;shift&#10;goto :parse_args&#10;:args_done&#10;$END$' description="Parse /flag arguments with shift" toReformat="false" toShortenFQNames="false">
+    <variable name="FLAG" expression="" defaultValue='"verbose"' alwaysStopAt="true"/>
+    <variable name="VAR" expression="" defaultValue='"VERBOSE"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="elevate" value="net session &gt;nul 2&gt;&amp;1&#10;if errorlevel 1 (&#10;    powershell -NoProfile -Command &quot;Start-Process -FilePath '%~f0' -ArgumentList '%*' -Verb RunAs&quot;&#10;    exit /b&#10;)&#10;$END$" description="Restart the script as administrator when needed" toReformat="false" toShortenFQNames="false">
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="choice" value='choice /c $KEYS$ /m "$PROMPT$"&#10;if errorlevel 2 goto :$NO$&#10;if errorlevel 1 goto :$YES$&#10;$END$' description="Ask the user to choose with choice" toReformat="false" toShortenFQNames="false">
+    <variable name="KEYS" expression="" defaultValue='"YN"' alwaysStopAt="true"/>
+    <variable name="PROMPT" expression="" defaultValue='"Continue?"' alwaysStopAt="true"/>
+    <variable name="YES" expression="" defaultValue='"yes"' alwaysStopAt="true"/>
+    <variable name="NO" expression="" defaultValue='"no"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="input" value='set "$VAR$="&#10;set /p "$VAR$=$PROMPT$: "&#10;if not defined $VAR$ (&#10;    echo Nothing entered. 1&gt;&amp;2&#10;    exit /b 1&#10;)&#10;setlocal EnableDelayedExpansion&#10;echo You entered: "!$VAR$!"&#10;endlocal&#10;$END$' description="Read user input safely" toReformat="false" toShortenFQNames="false">
+    <variable name="VAR" expression="" defaultValue='"ANSWER"' alwaysStopAt="true"/>
+    <variable name="PROMPT" expression="" defaultValue='"Value"' alwaysStopAt="true"/>
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+  <template name="utf8" value="chcp 65001 &gt;nul&#10;$END$" description="Read the script as UTF-8" toReformat="false" toShortenFQNames="false">
+    <context>
+      <option name="GMM_BATCH" value="true"/>
+    </context>
+  </template>
+</templateSet>

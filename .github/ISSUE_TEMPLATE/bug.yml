@@ -1,0 +1,39 @@
+name: Bug report
+description: Report reproducible incorrect behavior in Batch & CMD Script Support.
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: input
+    id: version
+    attributes: { label: Plugin version, placeholder: "0.1.0" }
+    validations: { required: true }
+  - type: input
+    id: ide
+    attributes: { label: IDE and build, placeholder: "IntelliJ IDEA 2026.1.4 / build 261.x" }
+    validations: { required: true }
+  - type: input
+    id: os
+    attributes: { label: Operating system, placeholder: "Windows 11 24H2 / Ubuntu 24.04 / macOS 15" }
+    validations: { required: true }
+  - type: dropdown
+    id: area
+    attributes: { label: Area, options: [Highlighting or parsing, Inspection (false positive or missed bug), Navigation or rename, Completion or documentation, Run configuration, Blinter, Other] }
+    validations: { required: true }
+  - type: textarea
+    id: sample
+    attributes: { label: Minimal script, render: batch, description: Remove secrets, internal paths and hostnames. }
+    validations: { required: true }
+  - type: textarea
+    id: behavior
+    attributes: { label: Expected and actual behavior, description: For inspections, say what cmd.exe actually does when you run the script. }
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes: { label: IDE log excerpt, description: Help | Show Log. Remove sensitive data. }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I reproduced this with the latest release and removed sensitive information.
+          required: true

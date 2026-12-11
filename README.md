@@ -1,0 +1,106 @@
+# Batch & CMD Script Support (GMM) for JetBrains IDEs
+
+Windows Batch (`.bat`) and CMD (`.cmd`) language support for IntelliJ IDEA, PyCharm, WebStorm, Rider, CLion, GoLand, PhpStorm and every other JetBrains IDE. Free and open source (MIT): every feature is included, with no paid tier.
+
+The two most downloaded Batch plugins on the Marketplace (4.3 million downloads together) stopped receiving updates in 2015 and 2021. This plugin starts from what users asked them for, and from what changed in Windows since then: Windows Terminal, UTF-8 everywhere, the removal of WMIC and the *BatBadBut* command-injection class.
+
+![Inspections in a batch script](screenshots/01-inspections.png)
+
+## Install
+
+- [JetBrains Marketplace](https://plugins.jetbrains.com/search?search=Batch%20CMD%20GMM) — open **Settings › Plugins › Marketplace** and search for **Batch & CMD Script Support (GMM)**.
+- [GMM Hub product page](https://gmmhub.net/products/batch-cmd-jetbrains?utm_source=github&utm_medium=readme&utm_campaign=batch-jetbrains).
+
+Requires a JetBrains IDE based on build **261 (2026.1) or newer**. Editing, navigation and inspections work on Windows, macOS and Linux; running scripts needs Windows.
+
+## Features
+
+### A parser that reads scripts the way cmd.exe does
+
+Keywords are only keywords where a command starts, `)` only closes a block that is open, variables are recognised inside quotes and `set /a`, and a lone `:` while you type never breaks the rest of the file. Every script in a corpus of 255 real-world files from 34 open-source projects (Apache Tomcat, Kafka, Hadoop, Spark, Solr, NiFi, Gradle, Maven, Node.js, .NET, Flutter, CPython, conda, vcpkg, Windows Terminal and more) parses without a single error, and CI keeps it that way.
+
+Highlighting covers keywords, internal and external commands, labels, `%VAR%`, `!VAR!`, `%~dp0`, `%%i`, `%VAR:~0,4%`, escapes, redirections and options, with its own page under **Settings › Editor › Color Scheme › Batch/CMD**.
+
+### Navigation and refactoring
+
+- **Labels**: go to definition (`Ctrl+B`), find usages (`Alt+F7`) and rename (`Shift+F6`); `:eof` is understood.
+- **Variables**: definitions from `set`, `set /a` and `set /p`; usages in `%VAR%`, `!VAR!`, `%VAR:~1%`, `if defined VAR` and `set /a` expressions. Names are case-insensitive, and rename changes every `set` of the variable together.
+- `call tools\build.cmd` and `"%~dp0setup.bat"` open the referenced script.
+- Structure view and folding of labels and blocks; `Ctrl+/` comments with `rem`.
+
+![Quick documentation](screenshots/02-documentation.png)
+
+### Quick documentation and completion
+
+`Ctrl+Q` on a command, keyword, option, `%~` modifier or dynamic variable explains it: `for /f` options, `if errorlevel`, `set /a` operators, `set /p`, `setlocal EnableDelayedExpansion`, `robocopy` exit codes and more, with a link to Microsoft Learn. Completion offers commands at the start of a command, labels after `goto`/`call`, and variables after `%` or `!`.
+
+### Inspections that catch the classic cmd.exe traps
+
+| Inspection | Example | Quick fix |
+|---|---|---|
+| Label does not exist | `goto :deploy` with no `:deploy` | Create the label |
+| Unused / duplicate label | two `:retry` labels | Remove the label |
+| `!VAR!` without delayed expansion | `echo !COUNT!` | Add `setlocal EnableDelayedExpansion` |
+| `%VAR%` read in the block that sets it | `( set V=1 & echo %V% )` | Use `!V!` |
+| `%ERRORLEVEL%` read after a command in the same block | `build.exe \|\| exit /b %ERRORLEVEL%` | Use `!ERRORLEVEL!` |
+| Single `%` loop variable | `for %i in (*) do …` | Use `%%i` |
+| Spaces around `=` | `set NAME = value` | Remove the spaces |
+| `::` that breaks a block | `::` as the last line before `)` | Replace with `rem` |
+| Batch file started without `call` | `npm ci` then more lines | Add `call` |
+| Unquoted comparison | `if %MODE%==release` | Quote both sides |
+| User input expanded unsafely | `set /p NAME=` then `echo %NAME%` | Use `!NAME!` |
+| Deprecated tools | `wmic`, `cacls`, VBScript via `cscript` | Replace `cacls` with `icacls` |
+| Variable that looks like a typo | `%OUPUT_DIR%` when `OUTPUT_DIR` is set | Change the name |
+| LF line endings | labels in an LF file | Convert to CRLF |
+| Encoding pitfalls | UTF-8 text without `chcp 65001`, BOM | Add `chcp 65001 >nul`, remove the BOM |
+
+The checks avoid false positives on the patterns real scripts use: `set "PATH=%PATH%;…"` in `if`/`else` branches, `endlocal & set "VAR=%VAR%"`, `set /p VAR=<file`, helper scripts that inherit delayed expansion from their caller, `goto %target%` dispatch, and `::` comments in the middle of a block. Every finding on the real-world corpus is reviewed and pinned in [`test/corpus/expected-findings.txt`](test/corpus/expected-findings.txt); among them are genuine bugs in Apache NiFi, Apache Solr, sbt, conda and the Maven Wrapper (for example `%ERRORLEVEL%` read inside the block that just ran the command).
+
+![Labels in the Structure view](screenshots/03-structure.png)
+
+### Running scripts
+
+- Run button in the gutter and in the editor context menu, and a **Batch Script** run configuration with arguments, working directory and environment variables.
+- Output is decoded in the console code page (or UTF-8 after `chcp 65001`), so non-English text is readable: the garbled output of older plugins came from decoding with the JVM default charset.
+- **Emulate terminal in output console** (on by default) answers `set /p` and `pause`, shows colours and sends `Ctrl+C`. Stop ends the whole process tree.
+- On macOS and Linux the run configuration explains that it needs Windows instead of failing.
+
+### Extras
+
+- **Show the line as cmd.exe expands it** (`Alt+Enter`): the current line with `%~dp0`, `%0` and variables set earlier in the script substituted, and escapes removed.
+- **Blinter** findings in the editor when [Blinter](https://github.com/BatchLang/Blinter) is installed and on PATH (or configured under **Settings › Languages & Frameworks › Batch/CMD**). Blinter is AGPL-3.0 and is not bundled.
+- Live templates: `header`, `forf`, `forfile`, `forin`, `forr`, `forl`, `iferr`, `ifexist`, `sub`, `args`, `elevate`, `choice`, `input`, `utf8`.
+- **File › New › Batch Script** creates a `.cmd` or `.bat` file with CRLF line endings.
+
+## Examples
+
+[`examples/`](examples) holds the scripts used in this README. CI checks that each one produces exactly the findings listed in [`examples/expected.txt`](examples/expected.txt):
+
+- [`build.cmd`](examples/build.cmd) — a clean script with subroutines, `for /f` and delayed expansion: no findings.
+- [`delayed-expansion.cmd`](examples/delayed-expansion.cmd) — `%COUNT%` inside the loop that changes it, `!COUNT!` without delayed expansion.
+- [`labels.cmd`](examples/labels.cmd) — missing, duplicate and unused labels.
+- [`missing-call.cmd`](examples/missing-call.cmd) — `npm ci` without `call`.
+- [`input-injection.cmd`](examples/input-injection.cmd) — `set /p` input expanded with `%NAME%`.
+- [`classic-mistakes.cmd`](examples/classic-mistakes.cmd) — `set X = y`, `%i`, unquoted `if`, `::` before `)`, `wmic`.
+
+## FAQ
+
+### Another Batch plugin is installed. Which one is used?
+
+Each plugin registers `.bat` and `.cmd`. The IDE asks once which file type to keep; choose **Batch/CMD** or change it later in **Settings › Editor › File Types**. Uninstall the others to avoid the question.
+
+### Why is `!VAR!` in a helper script not reported?
+
+A script without `setlocal` shares its caller's environment, including delayed expansion, so the plugin cannot know whether `!VAR!` expands. Add `setlocal` to a script that should control it.
+
+### Why native code instead of a language server?
+
+A native lexer and parser run in every JetBrains IDE without Node.js or another runtime, and give the platform features a language server cannot provide consistently: rename with preview, find usages, structure view, folding and inspections with quick fixes. The research behind the feature set is in [`docs/RESEARCH.md`](docs/RESEARCH.md).
+
+## Build
+
+```sh
+./gradlew test buildPlugin verifyPlugin --no-daemon
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under the [MIT License](LICENSE). Part of [GMM Hub](https://gmmhub.net).

@@ -1,0 +1,8 @@
+<html><body>
+cmd.exe expands <code>%VAR%</code> once when it reads a whole line or parenthesised block, before any command in it runs. A value set inside the block, and <code>%ERRORLEVEL%</code> after a command in the same block, are seen with their old values. Use <code>!VAR!</code> with delayed expansion.
+<p>Example:</p>
+<pre><code>if 1==1 (
+    set V=new
+    echo %V%
+)</code></pre>
+</body></html>

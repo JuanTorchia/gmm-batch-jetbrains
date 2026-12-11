@@ -1,0 +1,6 @@
+<html><body>
+cmd.exe reads batch files in 512-byte chunks and expects CRLF. With LF line endings it can miss labels, so <code>goto</code> and <code>call</code> jump to the wrong place or fail. Reported when the script uses labels.
+<p>Example:</p>
+<pre><code>:loop
+goto loop</code></pre>
+</body></html>

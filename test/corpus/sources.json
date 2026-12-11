@@ -1,0 +1,1790 @@
+{
+ "description": "Permissively licensed .bat/.cmd files from public repositories, pinned by commit and SHA-256. Parsed in CI with zero parse errors. OS/2 REXX .cmd files are excluded.",
+ "files": [
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/catalina.bat",
+   "license": "Apache-2.0",
+   "sha256": "3a9759d87a9cdce0718ee7b961715163dfd05b2595c6ec8ecae15b8d3056c4d5"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/ciphers.bat",
+   "license": "Apache-2.0",
+   "sha256": "b76d037cc183e8af09dfb79495118c60cbf6d61742bccf65525a87a83cabf23e"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/configtest.bat",
+   "license": "Apache-2.0",
+   "sha256": "b3a2be0f85201ac848624eb9783138361a7c300b15daf21db68fcf8eb131a115"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/digest.bat",
+   "license": "Apache-2.0",
+   "sha256": "0c11336b78924aaabac991e79cec40e39337cda0d4dc6ddd338b165a5f241562"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/makebase.bat",
+   "license": "Apache-2.0",
+   "sha256": "7ae8ee171740084c619b337e19b9ae460bb12fae07804bb060a1a5270304f160"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/migrate.bat",
+   "license": "Apache-2.0",
+   "sha256": "06e740cc87ac56a70f5f70bec48ae6cba25ad3fa9ab6750bd4019f4784e61d2a"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/service.bat",
+   "license": "Apache-2.0",
+   "sha256": "bd2224baf272ecc775309d66107ad64a9e9bea32b6886c1cbdd5a251727a25be"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/setclasspath.bat",
+   "license": "Apache-2.0",
+   "sha256": "9b01dd562f1c0c53664876feb5521b74e9aac090598e6fa53b849f230f158bee"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/shutdown.bat",
+   "license": "Apache-2.0",
+   "sha256": "e38e20d9f77b08ec1f062367acf7671a017e21c71373559bf8766829c69c9ef3"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/startup.bat",
+   "license": "Apache-2.0",
+   "sha256": "0d892716b759573ac6ff7745e33a4bc541ef89a1ccd20968d15f4440d389cf41"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/tool-wrapper.bat",
+   "license": "Apache-2.0",
+   "sha256": "eb71b16ee34e390ba84d8ee42e88f00552988b269821ae3b1cf5ed8e99b4d531"
+  },
+  {
+   "repo": "apache/tomcat",
+   "commit": "1b8035f340bf465b9064cc54b1ffe3ee74ef8e96",
+   "path": "bin/version.bat",
+   "license": "Apache-2.0",
+   "sha256": "2322ca60299035f511d4d45eab140dcb057c35b937c1da2d44fca68380af7682"
+  },
+  {
+   "repo": "apache/ant",
+   "commit": "582c378662c1aa18d9d7aee3e988b01c42748eb2",
+   "path": "bootstrap.bat",
+   "license": "Apache-2.0",
+   "sha256": "dc2d09906874ef571523cb83bcfdd92663af0c5945f59d823e267ef7b1899de4"
+  },
+  {
+   "repo": "apache/ant",
+   "commit": "582c378662c1aa18d9d7aee3e988b01c42748eb2",
+   "path": "build.bat",
+   "license": "Apache-2.0",
+   "sha256": "9c89eb3a1c988f29f110707e0576919a6f6c443d64e088cd70bdcd3909e4abde"
+  },
+  {
+   "repo": "apache/ant",
+   "commit": "582c378662c1aa18d9d7aee3e988b01c42748eb2",
+   "path": "src/script/ant.bat",
+   "license": "Apache-2.0",
+   "sha256": "f6664ee057e9a7829141e03088669fce7fb96f99ae49e1429d62cbfb8a7805cd"
+  },
+  {
+   "repo": "apache/ant",
+   "commit": "582c378662c1aa18d9d7aee3e988b01c42748eb2",
+   "path": "src/script/antRun.bat",
+   "license": "Apache-2.0",
+   "sha256": "0f52da793d118f7605dfd37810140744ab505e9faace67a688a649b702d541f1"
+  },
+  {
+   "repo": "apache/ant",
+   "commit": "582c378662c1aa18d9d7aee3e988b01c42748eb2",
+   "path": "src/script/lcp.bat",
+   "license": "Apache-2.0",
+   "sha256": "194b45210fabe8f4072518f4d465cc3348b6c5849bdb2b33b23a2985a46af0b6"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/connect-distributed.bat",
+   "license": "Apache-2.0",
+   "sha256": "ea7c1b4284b83324050951d880256eb21b66ae54c26d520de1350b0a6d7e027c"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/connect-internal-topics.bat",
+   "license": "Apache-2.0",
+   "sha256": "e0669793d4a96b31cfd5facbf3ca788400222eaa33c0b34793599348357c25f4"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/connect-plugin-path.bat",
+   "license": "Apache-2.0",
+   "sha256": "0fca48b1e0448e0be51db302984444476129d56930f9fe3363efa57fe83d801f"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/connect-standalone.bat",
+   "license": "Apache-2.0",
+   "sha256": "d349fee3a50eadabb6e398ca835fbef2f92958b07396b283b112b5afe3d46173"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-acls.bat",
+   "license": "Apache-2.0",
+   "sha256": "99ea51cb034b7f5f97183d5ba83bc5db97ac9c6c3dbd7e53d5af602795bc4437"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-broker-api-versions.bat",
+   "license": "Apache-2.0",
+   "sha256": "fc128260c2a6756891de837f2a92d417c4f8fd6a322ec2611d21503e07d1d78f"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-client-metrics.bat",
+   "license": "Apache-2.0",
+   "sha256": "de06c03128a5aadab73f117de8284a6f7c7aa4c76f1711f1ef50a911311bdb40"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-cluster.bat",
+   "license": "Apache-2.0",
+   "sha256": "ea6b968cde00c90378699700cfbff6475e769c8fcb761ebca8e69986986b410a"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-configs.bat",
+   "license": "Apache-2.0",
+   "sha256": "046df0a8b1275ffe5b05f7b24b134b69a991dd64b15f40bb56464a3cbf2b0951"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-console-consumer.bat",
+   "license": "Apache-2.0",
+   "sha256": "94f2914d3588475301504d29bf88fa5930145c541ec72dbcfe3c793571b9b1e1"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-console-producer.bat",
+   "license": "Apache-2.0",
+   "sha256": "a9916909830d299ad4c6518bfcb7375aafeab1f5001809a6229d4a8d4fb3c126"
+  },
+  {
+   "repo": "apache/kafka",
+   "commit": "23b6fb3f9f8bfff2f062891e3be48f7a866e50f6",
+   "path": "bin/windows/kafka-console-share-consumer.bat",
+   "license": "Apache-2.0",
+   "sha256": "f19d139ce55ae48312f3193a770c887eb2aaa71c1745c36a1ce4e378569091f5"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkCli.cmd",
+   "license": "Apache-2.0",
+   "sha256": "7523b53da038dc83d5954fb1b673d054efdb6ad0622833ddcd65db6151c3bcc0"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkEnv.cmd",
+   "license": "Apache-2.0",
+   "sha256": "178547b127ef82823d4219be4e584086da55e39833168b10e29679ca08cd1d58"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkServer.cmd",
+   "license": "Apache-2.0",
+   "sha256": "5d7b6d9a21b164631366372217ce96e331d38e48a5fb8b90a7bee646760c482b"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkSnapShotToolkit.cmd",
+   "license": "Apache-2.0",
+   "sha256": "9530e9cd9c8b37373e137a1d66631754f4dd73a49db2561ce51a6f31f6e65fc0"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkSnapshotComparer.cmd",
+   "license": "Apache-2.0",
+   "sha256": "cfbea6f4a3ec17a8102410a637a2a7d2515e859afbbaf9c9f7d4f4583505f141"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkSnapshotRecursiveSummaryToolkit.cmd",
+   "license": "Apache-2.0",
+   "sha256": "d957f23c81ced509f3b12d47b64db5129d817bdad96a0419d323bc4e0802bcd8"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "bin/zkTxnLogToolkit.cmd",
+   "license": "Apache-2.0",
+   "sha256": "3e2831fc9bf6585fe5c2d8c21f394c8ab92f499660a905e0993aa8ebbb26b3d9"
+  },
+  {
+   "repo": "apache/zookeeper",
+   "commit": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+   "path": "zookeeper-contrib/zookeeper-contrib-zooinspector/zooInspector.cmd",
+   "license": "Apache-2.0",
+   "sha256": "84f614e10e0f3623161adcaaa671aa19e6f20cddbbeafdfca18a77fc7ec5a49c"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "dev-support/bin/win-vs-upgrade.cmd",
+   "license": "Apache-2.0",
+   "sha256": "0e450c4f64895cbb6f40f618bc8d71ca2eeac6e8b29f4d986013cdd439a17418"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "dev-support/win-paths-eg.cmd",
+   "license": "Apache-2.0",
+   "sha256": "53080aaaf0bfdaf6bab5be9c38b9d2888332a58769ac488b054317f8bb8bd06b"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-common-project/hadoop-common/src/main/bin/hadoop-config.cmd",
+   "license": "Apache-2.0",
+   "sha256": "ec4e2781d5ed5f141e055af6558a322888428b377532e44986a48d50b844a113"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-common-project/hadoop-common/src/main/bin/hadoop.cmd",
+   "license": "Apache-2.0",
+   "sha256": "fb34ddd8703d14c896eff353c6b8c5c8b4b9a6fd522d275b81e97422b4c6710f"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-common-project/hadoop-common/src/main/bin/start-all.cmd",
+   "license": "Apache-2.0",
+   "sha256": "be1b6e23e0b9bcb293da2e6a7ac7f74e9a629c4f801fe6fef7842a69158f8011"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-common-project/hadoop-common/src/main/bin/stop-all.cmd",
+   "license": "Apache-2.0",
+   "sha256": "86c8762f6190cc83c24fbec4bbdf7d34c88d49c0bd815d4c2f3f202e35f2086f"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-common-project/hadoop-common/src/main/conf/hadoop-env.cmd",
+   "license": "Apache-2.0",
+   "sha256": "0b6176e6c165f9a94fbb22c3afd6372a9b0d33eed0841988c2eaa36f3415edec"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/bin/hdfs-config.cmd",
+   "license": "Apache-2.0",
+   "sha256": "d56a01cd751813c8c059fbcbe3f5d5d4b6985d8e9113e023338bad9be8719f4f"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/bin/hdfs.cmd",
+   "license": "Apache-2.0",
+   "sha256": "0e695019a341def870afea1be14533135680bce8386d8c8210d632237fe84cbf"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/bin/start-dfs.cmd",
+   "license": "Apache-2.0",
+   "sha256": "1bda40ac408a756feff8f4a23e6d0658df8e0b52f18281068ce2537b02c0f8e2"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/bin/stop-dfs.cmd",
+   "license": "Apache-2.0",
+   "sha256": "2663b5e4a79d26e5e6eb43007d24689ecb7f7e44cac309a8f0297782d5e34f22"
+  },
+  {
+   "repo": "apache/hadoop",
+   "commit": "1a708ebd338b03290f13c93ff4b6bf33e072ed62",
+   "path": "hadoop-hdfs-project/hadoop-hdfs/src/test/resources/topology-broken-script.cmd",
+   "license": "Apache-2.0",
+   "sha256": "df69ce256b46961bb139cb2aa5dafb5cdd7cff3f0e0f73af0d7493a3cd4f2c32"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/beeline.cmd",
+   "license": "Apache-2.0",
+   "sha256": "305bc8aae265cc93386097a37810ec745bff73dedabfd421de0b75c736ce372e"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/find-spark-home.cmd",
+   "license": "Apache-2.0",
+   "sha256": "c3b3a92bc39a6bb2a9e52b9724f0e33a3072abb4696e56d8166417e760be1fa1"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/load-spark-env.cmd",
+   "license": "Apache-2.0",
+   "sha256": "5d57c722a10dbb050fa118e1c410caecfd1e3e8d537313e4a63142db288fe161"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/pyspark.cmd",
+   "license": "Apache-2.0",
+   "sha256": "d41105773fc502671922eb3bf3a426af8fa57f1a5cd8f8bb2dadf1c09b57446b"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/pyspark2.cmd",
+   "license": "Apache-2.0",
+   "sha256": "6dbae852d33015c26fd79783cd2f6bd5ea26e6f8eb3048d78ee475e43b07b7e6"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/run-example.cmd",
+   "license": "Apache-2.0",
+   "sha256": "1a37d8986915a459668fb8fcd0514f5e5c2b2191a1239f3e70b5d3981d2cfa33"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/spark-class.cmd",
+   "license": "Apache-2.0",
+   "sha256": "086c7e84347c8df8a752c0d1407b87d53c0938b542e8de19e32090c9bb43d634"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/spark-class2.cmd",
+   "license": "Apache-2.0",
+   "sha256": "fac2af5af5d8bf24acd68eb73e3fffad3b79016aab25f3716deeee0b3321792a"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/spark-shell.cmd",
+   "license": "Apache-2.0",
+   "sha256": "61658be612a97176231c962969738035c7876bce1f85a9554e231ca9c15c5c27"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/spark-shell2.cmd",
+   "license": "Apache-2.0",
+   "sha256": "ba24861210dcc43187d117e8fdeaef061ba9329bdb83b95af7496b65516bed60"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/spark-sql.cmd",
+   "license": "Apache-2.0",
+   "sha256": "3d6cbc1a927bf1513baa02991927c03c4ff6f5baab5716d0a8e411177ecd41d6"
+  },
+  {
+   "repo": "apache/spark",
+   "commit": "bb92bc71239a825ebd7d89adb07771ab697add82",
+   "path": "bin/spark-sql2.cmd",
+   "license": "Apache-2.0",
+   "sha256": "870e731c3b803d18ca3f28014fb4e92468c49145040ed94c6d81a152ca507247"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "apache-maven/src/assembly/maven/bin/mvn.cmd",
+   "license": "Apache-2.0",
+   "sha256": "ad30d536273200c4c0bf6845c05d29dfef4edc411f9eb89973416787df5207c5"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "apache-maven/src/assembly/maven/bin/mvnDebug.cmd",
+   "license": "Apache-2.0",
+   "sha256": "64541217bd7b01113dc82419752e274f03107c1f11f9e8602d415c3e84c6e830"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "apache-maven/src/assembly/maven/bin/mvnenc.cmd",
+   "license": "Apache-2.0",
+   "sha256": "88c25df9002ea11ff2f2d714ebd707260de2eba86e052cd3cf4c9268553c1382"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "apache-maven/src/assembly/maven/bin/mvnsh.cmd",
+   "license": "Apache-2.0",
+   "sha256": "e3cdcfb724315dc1485ba16c695cd314c83ec1c74d3842a7d1515b7e1290f63f"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "apache-maven/src/assembly/maven/bin/mvnup.cmd",
+   "license": "Apache-2.0",
+   "sha256": "7c69694f1a488ad94cbdad20c2bb43d43856d20a3b8c6e17992fd5766549b4e5"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "apache-maven/src/assembly/maven/bin/mvnval.cmd",
+   "license": "Apache-2.0",
+   "sha256": "a88b892d35d126f8a532605b9e955688c96dea39d9d36945bf14f821f240dbb0"
+  },
+  {
+   "repo": "apache/maven",
+   "commit": "4bae85e00c0737d8d385d7f2cd89d5c368f9c00f",
+   "path": "its/run-its.bat",
+   "license": "Apache-2.0",
+   "sha256": "a02587678469ae9629d93e9034db4f58014577e9abac5d86967fa3a3b41af233"
+  },
+  {
+   "repo": "apache/maven-wrapper",
+   "commit": "377d1be42cea13d4bf2dc9d749a1e9f57c45b8fe",
+   "path": "maven-wrapper-distribution/src/resources/mvnw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "202302905424ff65d3ccb87dfd037d9f7d44cec76b734767673a568760b1361f"
+  },
+  {
+   "repo": "apache/maven-wrapper",
+   "commit": "377d1be42cea13d4bf2dc9d749a1e9f57c45b8fe",
+   "path": "maven-wrapper-distribution/src/resources/mvnwDebug.cmd",
+   "license": "Apache-2.0",
+   "sha256": "5c543320fe824bc30019ebea0888b4eddbd33e38b0d2c2cf8bde9753f8247e02"
+  },
+  {
+   "repo": "apache/maven-wrapper",
+   "commit": "377d1be42cea13d4bf2dc9d749a1e9f57c45b8fe",
+   "path": "maven-wrapper-distribution/src/resources/only-mvnw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "af2dada83d0ad4ddbea13eb2cb301c5b9bc109ddacdd4c955316d663361a6747"
+  },
+  {
+   "repo": "apache/maven-wrapper",
+   "commit": "377d1be42cea13d4bf2dc9d749a1e9f57c45b8fe",
+   "path": "maven-wrapper-distribution/src/resources/only-mvnwDebug.cmd",
+   "license": "Apache-2.0",
+   "sha256": "64e42a021e86f52632d835ddbd67c576278a26a05b5060eb8089b34ebcced02e"
+  },
+  {
+   "repo": "apache/maven-wrapper",
+   "commit": "377d1be42cea13d4bf2dc9d749a1e9f57c45b8fe",
+   "path": "maven-wrapper-plugin/src/it/repository/apache-maven-4.9.999-20250710.120440-1-bin.zip/apache-maven-4.9.999-SNAPSHOT/bin/mvn.cmd",
+   "license": "Apache-2.0",
+   "sha256": "89abee9e2c970c9481abc7a5a69e8e79377276a9afc6b535d4030ed46508f835"
+  },
+  {
+   "repo": "gradle/gradle",
+   "commit": "c33404ca535bd5736f5dc7283cf2b0e1ae94d7cb",
+   "path": ".teamcity/hooks/post-build.bat",
+   "license": "Apache-2.0",
+   "sha256": "84e36d3a311dd100cf6799bfe4aac757749bbfde60028cde8ca8c899f5aa453a"
+  },
+  {
+   "repo": "gradle/gradle",
+   "commit": "c33404ca535bd5736f5dc7283cf2b0e1ae94d7cb",
+   "path": ".teamcity/hooks/pre-build.bat",
+   "license": "Apache-2.0",
+   "sha256": "c35b337a8b1d9a96fc1be1f9387fab76a3e9cb4fd13fe83ae1bd68cb82cfbc31"
+  },
+  {
+   "repo": "gradle/gradle",
+   "commit": "c33404ca535bd5736f5dc7283cf2b0e1ae94d7cb",
+   "path": ".teamcity/hooks/scripts/check-maven-home-not-polluted.bat",
+   "license": "Apache-2.0",
+   "sha256": "c7b9662578beada8fafc8a082530bd8faebd65c9cfcf9e2884015947d3daad58"
+  },
+  {
+   "repo": "gradle/gradle",
+   "commit": "c33404ca535bd5736f5dc7283cf2b0e1ae94d7cb",
+   "path": ".teamcity/hooks/scripts/clean-maven-and-android-home.bat",
+   "license": "Apache-2.0",
+   "sha256": "ce87d7c6ddf230e68f0906ca46b50602f7da73ba3270407437cd84c76126ae91"
+  },
+  {
+   "repo": "gradle/gradle",
+   "commit": "c33404ca535bd5736f5dc7283cf2b0e1ae94d7cb",
+   "path": ".teamcity/mvnw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "9fa7bdc15ac293283221756b6df011dea04f8572ab3523351e09e1bbcf628810"
+  },
+  {
+   "repo": "gradle/gradle",
+   "commit": "c33404ca535bd5736f5dc7283cf2b0e1ae94d7cb",
+   "path": "gradlew.bat",
+   "license": "Apache-2.0",
+   "sha256": "ad2fac6060c5b929bed15d428e09483e52747d0120874346861ad4ec324af64c"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/cares/buildconf.bat",
+   "license": "MIT",
+   "sha256": "50773729e55300306384f6c02137c0e0f66836b3796433e16b62a0dffb8b8fa3"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/corepack.cmd",
+   "license": "MIT",
+   "sha256": "c50dc5168eff5c1e8dd07e179635924b344dd67bf58a69526d44f26803fa199f"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/corepack.cmd",
+   "license": "MIT",
+   "sha256": "920630a1d1ec47aedea7345e3c868ecdc07e191373497bbf47fbbf5942fbad4f"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/npm.cmd",
+   "license": "MIT",
+   "sha256": "834223f326442c96e0d2480390e2c341f01a1196e342f16fe00ef11b9431370d"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/npx.cmd",
+   "license": "MIT",
+   "sha256": "8007c6ca3cb132ed22c62ab6a93975eee5fac573b6827de24e0668ad74d2cde1"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/pnpm.cmd",
+   "license": "MIT",
+   "sha256": "045eb4580b746837ecf0091d32384dbf519fa4f33f9f1d4da9452b8cea7dc232"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/pnpx.cmd",
+   "license": "MIT",
+   "sha256": "05ac43e3237b9a146e432c3d785a22822828acce122740c0aad3dee35221b5c4"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/yarn.cmd",
+   "license": "MIT",
+   "sha256": "2daa763e70eae568ffdd7edaeb4f9edeeff5e8bad0fc773b1c3d750833629654"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/nodewin/yarnpkg.cmd",
+   "license": "MIT",
+   "sha256": "30fed702510a977562baefa059b3179ce4456d5b9f459671ba420e63ae81743b"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/npm.cmd",
+   "license": "MIT",
+   "sha256": "727e18574154a52a497d81f840461ac62655d101b2514ab8a3e8eccd0a3dc991"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/npx.cmd",
+   "license": "MIT",
+   "sha256": "7b179468496aabf9f4a852a1da671cc7bf074fbeed88261ee7c3e2bc9b1c9e2d"
+  },
+  {
+   "repo": "nodejs/node",
+   "commit": "4ff6e3fafbbba8684f61be8f51d4a9445f9d321b",
+   "path": "deps/corepack/shims/pnpm.cmd",
+   "license": "MIT",
+   "sha256": "b70680ee9e60e9906dc52e53acda23fd997aad01eddf7fe3fbcdfe28980f88e4"
+  },
+  {
+   "repo": "microsoft/vcpkg",
+   "commit": "dc0f219e397cea305777b0f86782fbcdb7ac8850",
+   "path": "bootstrap-vcpkg.bat",
+   "license": "MIT",
+   "sha256": "8e8ec8a66db4f9fa69e51ca725a2aeec3c2a99e4ee0040f50358ffd8776f82b5"
+  },
+  {
+   "repo": "microsoft/vcpkg",
+   "commit": "dc0f219e397cea305777b0f86782fbcdb7ac8850",
+   "path": "ports/qtbase/qmake.debug.bat",
+   "license": "MIT",
+   "sha256": "6590713a03831eb0840c67d2cd19a1d302a5e0b4f11450c9e673e64068910174"
+  },
+  {
+   "repo": "microsoft/vcpkg",
+   "commit": "dc0f219e397cea305777b0f86782fbcdb7ac8850",
+   "path": "ports/qtbase/qtpaths.debug.bat",
+   "license": "MIT",
+   "sha256": "70e24ca80571db1f8faab9add9b63cc2c9e5c4c1ef671839d600078580180cff"
+  },
+  {
+   "repo": "microsoft/vcpkg",
+   "commit": "dc0f219e397cea305777b0f86782fbcdb7ac8850",
+   "path": "ports/qtbase/windeployqt.debug.bat",
+   "license": "MIT",
+   "sha256": "b55b9fa5199b6ec8900dc6e7c536afe1aefd5e0e7a9c67bbd2541b9aab52102c"
+  },
+  {
+   "repo": "microsoft/vcpkg",
+   "commit": "dc0f219e397cea305777b0f86782fbcdb7ac8850",
+   "path": "ports/qttools/windeployqt.debug.bat",
+   "license": "MIT",
+   "sha256": "4bd1b18297ccde9456343b6c6c25e95a4688bd9e4faca2be0988b0016abf5c2f"
+  },
+  {
+   "repo": "microsoft/vcpkg",
+   "commit": "dc0f219e397cea305777b0f86782fbcdb7ac8850",
+   "path": "scripts/azure-pipelines/windows/bootstrap-from-source.cmd",
+   "license": "MIT",
+   "sha256": "e44865685252fe4d25cf985b5657c692482a8eb63c979732e209b3a25f809327"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "build.cmd",
+   "license": "MIT",
+   "sha256": "5020e2cdee6048d68981f7b67993e6aeccfeabed2f9f6faadeeb090d2faac453"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "dotnet.cmd",
+   "license": "MIT",
+   "sha256": "99587d554c9bd2d6e16caa2070ad33a42e89bbf5996e7e2bf2ffe0d5e8fe99b2"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/common/CIBuild.cmd",
+   "license": "MIT",
+   "sha256": "60233aea8a3968a5536fab41d0b781e3678aac9c502b6833d0dcd5eb1df5821e"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/common/build.cmd",
+   "license": "MIT",
+   "sha256": "211a2ca8ead6fe975d8c6374c0dd08921b30dad8d008d3b9290f6cb9b6ca8502"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/common/dotnet-install.cmd",
+   "license": "MIT",
+   "sha256": "2c8be2c4cb3af5096d7541b490999093c70f464d76a9665aabe33567a7338072"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/common/dotnet.cmd",
+   "license": "MIT",
+   "sha256": "6c0d788fb44709b3622a528729ac7bd3269f9116cd149bc72a90b119b3ac64d4"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/common/init-tools-native.cmd",
+   "license": "MIT",
+   "sha256": "5902941ba081b5fd8c7fa2b227e1a6f95a18cca6a33a4f7f185125911cbe17fc"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/native/gen-buildsys.cmd",
+   "license": "MIT",
+   "sha256": "8334e42cea1223730c904e5e2d73911c4ec2b2e127734208d2777d1f94bd5844"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/native/genmoduleindex.cmd",
+   "license": "MIT",
+   "sha256": "ed15e6b1b7f355b9433014e87d3b4b9f9a7ccfbc6408fc9b897e398ee3c043d9"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/native/init-vs-env.cmd",
+   "license": "MIT",
+   "sha256": "cbe58a3c97e8770bcd9636a8549d3081a9d52e126ee968f50a9a4252e6cda979"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/native/version/copy_version_files.cmd",
+   "license": "MIT",
+   "sha256": "f2a0ff1f18a54904fd712aad5010bee961ce5742b8496c72a304c25318e881d8"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "commit": "996f7632d9557edbf6a56e8c7efa2c95a058d07e",
+   "path": "eng/testing/AndroidRunnerTemplate.cmd",
+   "license": "MIT",
+   "sha256": "402185060f6e1c05f1b7aead63de687ce0a7b587ccbeb272affcf9153cfe9523"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "clean.cmd",
+   "license": "MIT",
+   "sha256": "3478143da559263e46af6cf51c1075f62334c31078a88c00adf607dfccbb7b20"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/build.cmd",
+   "license": "MIT",
+   "sha256": "138bdd82f932c2d7a58a38ad284fde938260cdd07318b28676e245236e6a3e35"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/common/CIBuild.cmd",
+   "license": "MIT",
+   "sha256": "60233aea8a3968a5536fab41d0b781e3678aac9c502b6833d0dcd5eb1df5821e"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/common/build.cmd",
+   "license": "MIT",
+   "sha256": "211a2ca8ead6fe975d8c6374c0dd08921b30dad8d008d3b9290f6cb9b6ca8502"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/common/dotnet-install.cmd",
+   "license": "MIT",
+   "sha256": "2c8be2c4cb3af5096d7541b490999093c70f464d76a9665aabe33567a7338072"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/common/dotnet.cmd",
+   "license": "MIT",
+   "sha256": "6c0d788fb44709b3622a528729ac7bd3269f9116cd149bc72a90b119b3ac64d4"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/common/init-tools-native.cmd",
+   "license": "MIT",
+   "sha256": "5902941ba081b5fd8c7fa2b227e1a6f95a18cca6a33a4f7f185125911cbe17fc"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/helix/content/RunPowershell.cmd",
+   "license": "MIT",
+   "sha256": "25781b16e147edf48f7cd959d97adfe3afc6fe7e5c5e571a5f717c2b9128a200"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/helix/content/runtests.cmd",
+   "license": "MIT",
+   "sha256": "a58fe89a6a6cba15c989ac437f942e01ea302fcb411e7973b6ccff6d111ebb28"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/scripts/mark-shipped.cmd",
+   "license": "MIT",
+   "sha256": "4d38f5b4fe5fa971c3716b435531c01455f019bedb956b1ab35671d0cfffdf93"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "eng/tools/startvs.cmd",
+   "license": "MIT",
+   "sha256": "4bd3b023e43d6efa7a42b1e223fb451e15912a587400c5fe9cf1a46c16a39933"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "commit": "d9a591458ef37fa89a9f80229b937c3b60a3584d",
+   "path": "restore.cmd",
+   "license": "MIT",
+   "sha256": "e92e4d02cc4525af6d4860efb5b2e4594f09c73a82301a9f98d85030f786211d"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "bin/dart.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "67e97292aab4ce63b385d39d73ce683fbb15ad01b3c2afa0826afc906073a198"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "bin/flutter-dev.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "deaf0ce3c059ab9e1ebc88dfce930cd832e6518eb10bd735992981ed5682df8c"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "bin/flutter.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "2b7ba2976ed9ebcbc459efa86d1148635b75e8cc6672aacd1b3f384df8b4611a"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "bin/internal/exit_with_errorlevel.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "8aef9584b72330655b648322262097804b32714e206d6ad73cbc452259165f35"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "bin/internal/shared.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "c7e93c21c220b53438da6e97c3d7c91af6318afd78cd0b747b5b93c04140ce63"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "dev/customer_testing/ci.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "99fdc6fe4a5437842655f6d6b67d3d5f69e925e5065ff6785e3e891460c94da3"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "dev/tools/format.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "43912b57c893a36e7cee85534acff7e9f54a22a2a8956837e50cdafb6a044508"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "engine/src/flutter/bin/et.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "b037d409ab8eadcf9d83b9509fcb8c6700c2028972f87e7da9aa7475ef9d27cf"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "engine/src/flutter/ci/format.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "7fa6b642fb40d1ef573262834030059c239044c92b9ae4bfdae664d604a0f811"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "engine/src/flutter/lib/web_ui/dev/felt.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "0396b798a53457153e53686bc5d0506ab1ae3c490c38e9febe249c171db5c13c"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "engine/src/flutter/tools/gn.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "267c239e11017f4eb82eb547191837c43a870d74231e9e815ea85950ad8142ea"
+  },
+  {
+   "repo": "flutter/flutter",
+   "commit": "cf6eab93bc3f096f244ba32aa87efbab9ff0508a",
+   "path": "engine/src/flutter/tools/yapf.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "cd27592617cb745cab9b3fae18d8781a5052a32ca7e344939c916e39a4f20da8"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/Library/bin/conda.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "4e0ef4a4b49d5c1d1f77c46f8b09265d911feabe6ea27c6a958e61d053606b35"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/Scripts/activate.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "6de4320d551d9135fa375451da35d43046b0ecc7e584320d99ba1af2c89c7339"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/_conda_activate.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "58911fbc3fa5b6429f46e7e1491a55b11e026b6157dbc2c30a27a205b7e34035"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/activate.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "2cd5c8dce2e82ca2437dedd8f8493d236d284da020f5a1decbbc8685abb6227c"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/conda.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "52ba7ed051ad4cb0f609e01a11b38373fe1dcb87925d03a42aa1385d416db177"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/conda_auto_activate.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "342475a24199b48e5917994d4143cbd0d8b8f5298c3f10665d92bca8a96ee2e0"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/conda_hook.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "6f8fef1a8bbb9cc0dd44ac87f87c93913f66cc28e1e170623e3ab87643f592c9"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/deactivate.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "f624f6fe6a41c2d63e77b4c876583019ee6468670f4e885748d6d72d5075c0b2"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "conda/shell/condabin/rename_tmp.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "a5c6871a1f2cd2652dba63c6b3e048a5450737bfc0774fe3cbce9eec73655be1"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "dev/start.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "6b92d03b3c623c8c177a0b20aeb3e47db5a583d5186669b39fad1846fe9df860"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "recipe/run_test.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "a0308dec51878c27ebfacd546e2e811bf8c727c8cb775a4b008afedd901ff052"
+  },
+  {
+   "repo": "conda/conda",
+   "commit": "1bf77eb741e2056eb423251ec9a961bbe8ed9f6f",
+   "path": "tests/data/recipes/activate_deactivate_package/src/etc/conda/activate.d/activate.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "80afce465b21402a491c836ba44e05b1f901a3be83f4669afa578420c859d568"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "Doc/make.bat",
+   "license": "PSF-2.0",
+   "sha256": "ba728b32ece73b0a4682683779de1b9c2d1591f8c6f09cbf18cd93b50aa14aeb"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "Lib/ctypes/macholib/fetch_macholib.bat",
+   "license": "PSF-2.0",
+   "sha256": "cda880175e916ece98346966b5e081d91f420b5c7c0eeb8443690f2c79b49809"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "Lib/idlelib/idle.bat",
+   "license": "PSF-2.0",
+   "sha256": "24b837676a1a43b3350522e915e7bec6180b72990d4e5067ae013d69c9c37224"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "Lib/venv/scripts/nt/activate.bat",
+   "license": "PSF-2.0",
+   "sha256": "9425c02ff01451ad0df96be475f9851708f921b28575637c35b7958516173f60"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "Lib/venv/scripts/nt/deactivate.bat",
+   "license": "PSF-2.0",
+   "sha256": "c33a3fa2babd9eeb524c4c61cbb170616bed4451698c587b0f4e3840c4c5cb2f"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "Modules/_decimal/tests/runall.bat",
+   "license": "PSF-2.0",
+   "sha256": "7e60f161f443c1abe00c4064fc364888a88ba15fce084fdf194bf588a23805a6"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "PCbuild/blurb.bat",
+   "license": "PSF-2.0",
+   "sha256": "fdf1af0ec1d154388f35f0640bcec06a81204af46c1cea1c15718351e944e557"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "PCbuild/build.bat",
+   "license": "PSF-2.0",
+   "sha256": "c44edbf929b3d60992b4dbf9c40467635f6a732c861d3652ffcd249a630aba45"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "PCbuild/build_env.bat",
+   "license": "PSF-2.0",
+   "sha256": "b4a64f5b21ffac6c04ad3509b5f7526289a549c66b37beed76b008c6fcb3538d"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "PCbuild/clean.bat",
+   "license": "PSF-2.0",
+   "sha256": "310c3dc27e4d5c30891cf5256f5e8a6743bf961193a88d8d5fd63ec4f81b5bd5"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "PCbuild/env.bat",
+   "license": "PSF-2.0",
+   "sha256": "43d1275dd4042650f20c2c3863aa62f980ecded2ad80ba8cfb14246ea24d9a78"
+  },
+  {
+   "repo": "python/cpython",
+   "commit": "a6245a8e7c7e04d9b78c5f63942d9e225b63c987",
+   "path": "PCbuild/find_msbuild.bat",
+   "license": "PSF-2.0",
+   "sha256": "9cd4e0003836bd013f2b33113a9558f097b1462068516be0cc9672663f9f79b1"
+  },
+  {
+   "repo": "pallets/flask",
+   "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+   "path": "docs/make.bat",
+   "license": "BSD-3-Clause",
+   "sha256": "28aa5a45fae5d43d8a0e7e3d656e42a592b30d05a0838521bef6216d450b93b9"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/host/ft_host/runtest.bat",
+   "license": "MIT",
+   "sha256": "f431f6a4267696b216a365347831d0b602c1e62476bd66bccc80460f82f6ed89"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/host/ft_uia/run.bat",
+   "license": "MIT",
+   "sha256": "d4cb5ff71e2175f25b97c8fb222e6f5697da21465da26cc87d685b40c5a21c39"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/host/runft.bat",
+   "license": "MIT",
+   "sha256": "79511222e215416058b12b1a6957b431df0df061d2ed7dba46d846a9ba9e56df"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/host/runtests.bat",
+   "license": "MIT",
+   "sha256": "5980f158e3dca817f371a0af40883b2a1105869d94eafb71e47d4b58e12ebb53"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/host/runut.bat",
+   "license": "MIT",
+   "sha256": "64bcc1e774a868d2f3d1db93c34c25d613017f66b81f5cbfb9a7836bacc70e59"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/adapter/runtest.bat",
+   "license": "MIT",
+   "sha256": "55b3256b9bf1fdcaf7abf42747d90c0c5c0d4a5ee197ac3fb3a04a94150af906"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/adapter/ut_adapter/run.bat",
+   "license": "MIT",
+   "sha256": "d4f78fa90f2f4ec3c6472724dde44c1a19e882e7c094c177ca247b5e8c727671"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/parser/delfuzzpayload.bat",
+   "license": "MIT",
+   "sha256": "2f931ff141a487b8a1846772cc85fdce5d849a956b39c0f9ba3204ede856e159"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/parser/ft_fuzzer/run.bat",
+   "license": "MIT",
+   "sha256": "02f3321febf35ef3aa0f1f8ae0804cec613afba9f9bf280c45fb2add20644ecf"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/parser/ft_fuzzwrapper/colortest.bat",
+   "license": "MIT",
+   "sha256": "c85f35a9e0547f5cb83e3917ec24e200401d6d27df4d1c5a0631362017ef797d"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/parser/ft_fuzzwrapper/run.bat",
+   "license": "MIT",
+   "sha256": "73e9a67645e1d873cfa3ecccd94c5e8cf627eef08830a0aab054eaa17271ed0d"
+  },
+  {
+   "repo": "microsoft/terminal",
+   "commit": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "path": "src/terminal/parser/runfuzz.bat",
+   "license": "MIT",
+   "sha256": "7ddcdf384da893b72d02fa9720db956aaa684baf8d84966ff608920feffe1b46"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "gradlew.bat",
+   "license": "Apache-2.0",
+   "sha256": "57931b17dd228e5c24dac90e815d0bf82477e831a4618dfab4136f5446b42a9f"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/grape.bat",
+   "license": "Apache-2.0",
+   "sha256": "564d9187f3572b35325ade7d6a3e63682af11783a9fdeed0f9ae1ba9fbddd94c"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovy.bat",
+   "license": "Apache-2.0",
+   "sha256": "cb25885a3bca5bee12d89c152c7594dbb9626ffd648905fec61ba8d9bbd23417"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovyConsole.bat",
+   "license": "Apache-2.0",
+   "sha256": "b12d78af019d72aa1d234e6bc0b8a929540200ade9efee92a2fcaf41541f2a5f"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovyc.bat",
+   "license": "Apache-2.0",
+   "sha256": "b6cfee79fdb537483ec170ff23aebacb2e0140a77d9c40b8fc076455b23c3776"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovydoc.bat",
+   "license": "Apache-2.0",
+   "sha256": "23d5816a6bbf65bf87a2595fe6940443ac595a8920494524fab36f29b6c3be39"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovylsp.bat",
+   "license": "Apache-2.0",
+   "sha256": "2ada7c6fa83bb43275259253642a2aef95c2230a5b8735bdb6b135a9c31b54da"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovymcp.bat",
+   "license": "Apache-2.0",
+   "sha256": "7089e4ae43452ccc8b98c573a4aebe629b051552d3a7434955384e6aab68e456"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/groovysh.bat",
+   "license": "Apache-2.0",
+   "sha256": "a6f9279f323d8b47038b2ff1f6bfd81ab1a798e3285e505f0e1bd5d9f0d5f642"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/java2groovy.bat",
+   "license": "Apache-2.0",
+   "sha256": "e677f956e58ca44003760e231ab3bc646c5767889c08fe66e8401644939efc3f"
+  },
+  {
+   "repo": "apache/groovy",
+   "commit": "91da802bc77f9cf7b2c1a2c95969cbeff23d4198",
+   "path": "src/bin/startGroovy.bat",
+   "license": "Apache-2.0",
+   "sha256": "77ecdaa04c302fd839eae0da0945f963ae073e7d83f332f6db2b97c5c872043d"
+  },
+  {
+   "repo": "apache/activemq",
+   "commit": "830cf1c220df09bd66996290faa61464975e7435",
+   "path": "assembly/src/release/bin/activemq-admin.bat",
+   "license": "Apache-2.0",
+   "sha256": "415001c94914b323471af52ecd8b78ad691f58febd8b90a9da26436d4ff46f95"
+  },
+  {
+   "repo": "apache/activemq",
+   "commit": "830cf1c220df09bd66996290faa61464975e7435",
+   "path": "assembly/src/release/bin/activemq.bat",
+   "license": "Apache-2.0",
+   "sha256": "bdc3537a2c33de41c17ec5e7db07f80ee9b7b4a525c882ba6dfe0aa9c750d21f"
+  },
+  {
+   "repo": "apache/activemq",
+   "commit": "830cf1c220df09bd66996290faa61464975e7435",
+   "path": "assembly/src/release/bin/win64/InstallService.bat",
+   "license": "Apache-2.0",
+   "sha256": "2028f582f1fa96e522143a7cb37bb6e2ec1fa16dfdb3917747994f1815c3c735"
+  },
+  {
+   "repo": "apache/activemq",
+   "commit": "830cf1c220df09bd66996290faa61464975e7435",
+   "path": "assembly/src/release/bin/win64/UninstallService.bat",
+   "license": "Apache-2.0",
+   "sha256": "e3184e3e47ddb15cd074e5816fc8cb59972a13cc0c96a6873b5ea9ac98e004f2"
+  },
+  {
+   "repo": "apache/activemq",
+   "commit": "830cf1c220df09bd66996290faa61464975e7435",
+   "path": "assembly/src/release/bin/win64/activemq.bat",
+   "license": "Apache-2.0",
+   "sha256": "ef772808902b9b7b51d8dcd22b5d28ba339535c70a85921c8eb9bfbc37ef80f6"
+  },
+  {
+   "repo": "apache/solr",
+   "commit": "83cce6688542a23d2a29a2d5bce0e5208108df32",
+   "path": "gradlew.bat",
+   "license": "Apache-2.0",
+   "sha256": "8dbd707cabd806d9349ee99a0450ea1036abc8599d28d8b76cf69979196b0730"
+  },
+  {
+   "repo": "apache/solr",
+   "commit": "83cce6688542a23d2a29a2d5bce0e5208108df32",
+   "path": "solr/bin/solr.cmd",
+   "license": "Apache-2.0",
+   "sha256": "1c045e9066544a20c43914626f0f89cd714a12ce19776aa4d4b0d411c3363ccc"
+  },
+  {
+   "repo": "apache/solr",
+   "commit": "83cce6688542a23d2a29a2d5bce0e5208108df32",
+   "path": "solr/bin/solr.in.cmd",
+   "license": "Apache-2.0",
+   "sha256": "0a78cac098a15ce354fd3cf45960eb4a689e8685224da86a26bfc1109fb6b096"
+  },
+  {
+   "repo": "apache/solr",
+   "commit": "83cce6688542a23d2a29a2d5bce0e5208108df32",
+   "path": "solr/cross-dc-manager/bin/cross-dc-manager.cmd",
+   "license": "Apache-2.0",
+   "sha256": "1feb437c8ad73be894ae7a68a4981941e092c4784d10d69afa0d9dd328f48370"
+  },
+  {
+   "repo": "apache/solr",
+   "commit": "83cce6688542a23d2a29a2d5bce0e5208108df32",
+   "path": "solr/test-framework/src/test-files/cats/mytool.cmd",
+   "license": "Apache-2.0",
+   "sha256": "78d4b1040f757a616389fd3c1032feba9d1175042618cb4a1e1b94bca313f90a"
+  },
+  {
+   "repo": "apache/solr",
+   "commit": "83cce6688542a23d2a29a2d5bce0e5208108df32",
+   "path": "solr/test-framework/src/test-files/cats/othertool.cmd",
+   "license": "Apache-2.0",
+   "sha256": "ce128414472e194f3bf1a8cec9c5d22be203e71dd93bf832e0ecc40847a2877b"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/create-rmi-keystore.bat",
+   "license": "Apache-2.0",
+   "sha256": "917ec1c27cb8fe434938bf6324b312b40790f667c622d5133b4ad2c1a781f032"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/heapdump.cmd",
+   "license": "Apache-2.0",
+   "sha256": "86d9c705c09b387502416c09c59fea0f7705aa28c845799a01169ada59becf98"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/jmeter-n-r.cmd",
+   "license": "Apache-2.0",
+   "sha256": "40a0d1ce6c2bbec24462b348671307352a93c1aa9461e31aab0b3941bd1e97e8"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/jmeter-n.cmd",
+   "license": "Apache-2.0",
+   "sha256": "bac774ad5c9e839f6e5d33ae7f3dc418cf7415001d15297232f03afee2689541"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/jmeter-server.bat",
+   "license": "Apache-2.0",
+   "sha256": "4dde9aa76244e220329b88710ccc3102a0ac6881af6c705a92a211ff437b4c97"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/jmeter-t.cmd",
+   "license": "Apache-2.0",
+   "sha256": "dc7ccfe2fca6be43699c1b610d5406d89756bedb620fd6c6f1bc0bafde60f19d"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/jmeter.bat",
+   "license": "Apache-2.0",
+   "sha256": "9f23bfaf30961c87fb12ce61aeaeeaac062fffbabde5b1c12aa36926cb7bd9f5"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/jmeterw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "31997063892156ec0df7b36201c49273562fc395ad96f3c71d169eab05f1b294"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/mirror-server.cmd",
+   "license": "Apache-2.0",
+   "sha256": "4eef0eaf03ec79d8c0d556be241cfc5ba37743e2606d1467a316e4d988214f1f"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/shutdown.cmd",
+   "license": "Apache-2.0",
+   "sha256": "0ff95f92a4fb1e322386bcc09660d6907e602bde952d3b2bf90d057ddfe155b7"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/stoptest.cmd",
+   "license": "Apache-2.0",
+   "sha256": "680d3acc30df755309510953e06bb89f0b105ee3128bde35032238de3e197bec"
+  },
+  {
+   "repo": "apache/jmeter",
+   "commit": "815d2914a847cee051b64d07812d39d1ed5524ad",
+   "path": "bin/threaddump.cmd",
+   "license": "Apache-2.0",
+   "sha256": "e661f3325f84b6708d362174a4c0da2df6370d6115630a6f3161ff38300031a0"
+  },
+  {
+   "repo": "apache/tinkerpop",
+   "commit": "8fe4f17ca5272ed9dbc8eece63e3accd561d73b7",
+   "path": "gremlin-console/bin/gremlin.bat",
+   "license": "Apache-2.0",
+   "sha256": "9f78c4e25381df70710b3afe37efef918e57d2d2b483f84459ba84d9550dac48"
+  },
+  {
+   "repo": "apache/tinkerpop",
+   "commit": "8fe4f17ca5272ed9dbc8eece63e3accd561d73b7",
+   "path": "gremlin-console/src/main/bin/gremlin.bat",
+   "license": "Apache-2.0",
+   "sha256": "654140c3c301da6125ae064fe36f34c69904dc311625f50d5abb10af48f1ee7a"
+  },
+  {
+   "repo": "apache/tinkerpop",
+   "commit": "8fe4f17ca5272ed9dbc8eece63e3accd561d73b7",
+   "path": "gremlin-server/src/main/bin/gremlin-server.bat",
+   "license": "Apache-2.0",
+   "sha256": "75941db33e78d7c7c26bd5f4403fcbf238c0881a7aff8e8b401ce44fac6dac02"
+  },
+  {
+   "repo": "neovim/neovim",
+   "commit": "48cd9c9ec26203f7421509da990036395994a537",
+   "path": "runtime/scripts/less.bat",
+   "license": "Apache-2.0",
+   "sha256": "4c5eb447f968f3d5082e03af8c7924bc6987fa664bfccc42fc1bcee762c5c669"
+  },
+  {
+   "repo": "neovim/neovim",
+   "commit": "48cd9c9ec26203f7421509da990036395994a537",
+   "path": "test/functional/fixtures/bin/false.cmd",
+   "license": "Apache-2.0",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "repo": "neovim/neovim",
+   "commit": "48cd9c9ec26203f7421509da990036395994a537",
+   "path": "test/functional/fixtures/bin/null.cmd",
+   "license": "Apache-2.0",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "repo": "neovim/neovim",
+   "commit": "48cd9c9ec26203f7421509da990036395994a537",
+   "path": "test/functional/fixtures/bin/true.cmd",
+   "license": "Apache-2.0",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "repo": "neovim/neovim",
+   "commit": "48cd9c9ec26203f7421509da990036395994a537",
+   "path": "test/functional/fixtures/cmdscript.cmd",
+   "license": "Apache-2.0",
+   "sha256": "2abcc737abd101f5d9f8d5220cde0ba228875d9da006b61d00db8ad6b9b61bdb"
+  },
+  {
+   "repo": "coreybutler/nvm-windows",
+   "commit": "32ef4fcee8e69678d06e19fa9b1760a0b7a99913",
+   "path": "installer/build-installer.bat",
+   "license": "MIT",
+   "sha256": "75424d6f2150058bca2e16672adb67a524f2b8b2da4237804972c358f837c7f8"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "analysis/test-data-manager/test-data-manager.bat",
+   "license": "Apache-2.0",
+   "sha256": "70e02b874753d21e3d163b0631c25d339c068502bc2fb89ad4003abc943db613"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kapt.bat",
+   "license": "Apache-2.0",
+   "sha256": "ee60aba285fa4f45766be3dea1562263258e546854f605ad13e36b9b7172b180"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kotlin.bat",
+   "license": "Apache-2.0",
+   "sha256": "8885495cf55755e272d00980109ca8b5ac654928483412feeb50ce97c6647a74"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kotlinc-js.bat",
+   "license": "Apache-2.0",
+   "sha256": "03996524021ae9702a210c5f2488376d9f67e1ebf33f83d2314067b33e6d41c5"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kotlinc-jvm.bat",
+   "license": "Apache-2.0",
+   "sha256": "c062159858b9c9dd4565897be7eedaa3f39c673554a2141695baa4ca41db7bb9"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kotlinc-wasm.bat",
+   "license": "Apache-2.0",
+   "sha256": "2e68065c4309c6e9851eb3fdd34a3588193db391aa3251daced40d9b2fb2c937"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kotlinc.bat",
+   "license": "Apache-2.0",
+   "sha256": "29dea638709e4f42e8bf2c220552cca9cdd0b85dce519366f784abe61017bde7"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "commit": "5df247d2aa2155e82ccf8514410377f0b031a4a0",
+   "path": "compiler/cli/bin/kotlinr.bat",
+   "license": "Apache-2.0",
+   "sha256": "5a9a6c5204922eb49a1ce7d5e19142a3c5f80e65e550fd6be70088cd848af4d8"
+  },
+  {
+   "repo": "sbt/sbt",
+   "commit": "9362ecb63e9b4ab3fc13299a06ed872db4ac8308",
+   "path": "launcher-package/bin/coursier.bat",
+   "license": "Apache-2.0",
+   "sha256": "a1252835340b3dd7618165849c45756442217d5b714438677f56d40bf36c743b"
+  },
+  {
+   "repo": "sbt/sbt",
+   "commit": "9362ecb63e9b4ab3fc13299a06ed872db4ac8308",
+   "path": "launcher-package/citest/test.bat",
+   "license": "Apache-2.0",
+   "sha256": "9fc1702975ffadd4c12539667a168e3cf69d3162bbb0c13501343bd68c25a2b9"
+  },
+  {
+   "repo": "sbt/sbt",
+   "commit": "9362ecb63e9b4ab3fc13299a06ed872db4ac8308",
+   "path": "launcher-package/citest/test3/test3.bat",
+   "license": "Apache-2.0",
+   "sha256": "0c9d09e4bb393f2e2f4a4d92e22a70a9465acfce8a15454fc675ba40dbf50d50"
+  },
+  {
+   "repo": "sbt/sbt",
+   "commit": "9362ecb63e9b4ab3fc13299a06ed872db4ac8308",
+   "path": "launcher-package/integration-test/bin/java.cmd",
+   "license": "Apache-2.0",
+   "sha256": "905de3a977855d92caf8588d05b7daf18f7db7eaa07a094f6f5d00fc1b2c767e"
+  },
+  {
+   "repo": "sbt/sbt",
+   "commit": "9362ecb63e9b4ab3fc13299a06ed872db4ac8308",
+   "path": "launcher-package/src/universal/bin/sbt.bat",
+   "license": "Apache-2.0",
+   "sha256": "bf67df48d5119396e1101576f52c48fe1f666d5cd797e5368e7df69ea73add80"
+  },
+  {
+   "repo": "scala/scala",
+   "commit": "74874d44c50c45c86f4f10d29c8b7c43a1a9ebb8",
+   "path": "scripts/generate-spec-pdf.bat",
+   "license": "Apache-2.0",
+   "sha256": "25cb2c1a852d31da9368be3ee44652642a46788a5e5a4e8f2ca55c95103259ea"
+  },
+  {
+   "repo": "scala/scala",
+   "commit": "74874d44c50c45c86f4f10d29c8b7c43a1a9ebb8",
+   "path": "test/files/jvm/mkLibNatives.bat",
+   "license": "Apache-2.0",
+   "sha256": "719564eb4f9c3b0bc22e428d8ddb91994aecd334fc2df9aeb3205bf93d841d85"
+  },
+  {
+   "repo": "apache/tika",
+   "commit": "cc578fdfddcdd9510332a82d9a604f473e9b042d",
+   "path": "mvnw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c"
+  },
+  {
+   "repo": "apache/tika",
+   "commit": "cc578fdfddcdd9510332a82d9a604f473e9b042d",
+   "path": "tika-parsers/tika-parsers-standard/tika-parsers-standard-integration-tests/src/test/resources/test-documents/testBAT.bat",
+   "license": "Apache-2.0",
+   "sha256": "234b3d90db3420c41a787171da64970810a58112680206f18eb6dc771f051e03"
+  },
+  {
+   "repo": "apache/tika",
+   "commit": "cc578fdfddcdd9510332a82d9a604f473e9b042d",
+   "path": "tika-parsers/tika-parsers-standard/tika-parsers-standard-integration-tests/src/test/resources/test-documents/testBATUpper.bat",
+   "license": "Apache-2.0",
+   "sha256": "269d04ed6c57ff18e17c360814bfe9c8f2b5e3c7b9e50a60655d2d8266775187"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/NetworkServerControl.bat",
+   "license": "Apache-2.0",
+   "sha256": "a66b06d9091036a2f5bd9fb6114fc04fc7ca55f33d06309fb81f569ea887c2d0"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/dblook.bat",
+   "license": "Apache-2.0",
+   "sha256": "395a9e508e1938c0e80a238ab642a20928ae5c3f759277ecf26c5017a32d8e32"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/derby_common.bat",
+   "license": "Apache-2.0",
+   "sha256": "4cbcf07d02c747a449e86251ae25bd61f8b6b926c7548cd965c3a679a15d88c2"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/ij.bat",
+   "license": "Apache-2.0",
+   "sha256": "aaae6ee0ed6dedbd414748a41b6550e039c03c890b5919d869abbd6123f92c6c"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/setEmbeddedCP.bat",
+   "license": "Apache-2.0",
+   "sha256": "f0d13063f31d6fbe80a7d66c8a5575ab82d6cbbfbc6ab7ddc67ab39c40bb0896"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/setNetworkClientCP.bat",
+   "license": "Apache-2.0",
+   "sha256": "524ad04e8c2bf9572642f4f10c99f26463730b9c94c14ad60c42da2645460087"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/setNetworkServerCP.bat",
+   "license": "Apache-2.0",
+   "sha256": "10f3c9e0840aa1a228c436a1f5521eabf7b74fd9eb31cca106932c557f703640"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/startNetworkServer.bat",
+   "license": "Apache-2.0",
+   "sha256": "2bb7a69d8b5531c38d4662b45a240b45f07d2e7eb99a67b2a4e8de91ec06d127"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/stopNetworkServer.bat",
+   "license": "Apache-2.0",
+   "sha256": "2919c6321b4a4c9b3c2650c854db2c5cf2b0449a37b2fc0e5d38f40566ed0c62"
+  },
+  {
+   "repo": "apache/derby",
+   "commit": "4253dcf4aa37dc64cf7235d494cd2f00f72e678a",
+   "path": "bin/sysinfo.bat",
+   "license": "Apache-2.0",
+   "sha256": "ed4d44302096e2418bc69f2da55be02f64cf13e671a8629c72a30e2b8362f16b"
+  },
+  {
+   "repo": "apache/flink",
+   "commit": "c1ca680bc831cedef8c758b4f9dff6fdc3425772",
+   "path": "flink-python/pyflink/bin/pyflink-udf-runner.bat",
+   "license": "Apache-2.0",
+   "sha256": "0b781637cde0c97b3288451a7bb3ea8a89a6d3ffa92c121de221fd0049356af9"
+  },
+  {
+   "repo": "apache/flink",
+   "commit": "c1ca680bc831cedef8c758b4f9dff6fdc3425772",
+   "path": "mvnw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/delete-service.bat",
+   "license": "Apache-2.0",
+   "sha256": "110052db0e3605bd5b3252979f860355c0ab73c7381420522f92f6426b2cbeb9"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/dump-minifi.bat",
+   "license": "Apache-2.0",
+   "sha256": "48d77bf5135b1b7564ab266d6c25c9ed5be1b4e75e4823335d3756e5f8ade8b2"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/flowstatus-minifi.bat",
+   "license": "Apache-2.0",
+   "sha256": "e110b8f73529481867c02ac1ffdf7103e4b58901a252d16e1637d842e528e771"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/install-service.bat",
+   "license": "Apache-2.0",
+   "sha256": "0502663397b09abd4fa62d16df1659f1968716f19b235757f55e97e69b451d7b"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/minifi-env.bat",
+   "license": "Apache-2.0",
+   "sha256": "3ab8243b2b5f06ebf928408efb3b3fe3f9f6fc01be4e2ca95c4d5d78eb95de4f"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/run-minifi.bat",
+   "license": "Apache-2.0",
+   "sha256": "afc6ce9adbaba492e757da9ced1c4699a35831e638b175904d84bc03ccde5ce2"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-nar-bundles/minifi-framework-bundle/minifi-framework/minifi-resources/src/main/resources/bin/status-minifi.bat",
+   "license": "Apache-2.0",
+   "sha256": "664bf76e873672e847aebc45fef0aa0e7e53750af42363b00cc5ffe0ee132319"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "minifi/minifi-toolkit/minifi-toolkit-assembly/src/main/resources/bin/config.bat",
+   "license": "Apache-2.0",
+   "sha256": "0dfc25a025bb5a9613fa026bddb7aa202450273e6dd2c5738aa033a110386e18"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "mvnw.cmd",
+   "license": "Apache-2.0",
+   "sha256": "b4e48a85e337d84832df425cff8e54fcacaf16d678044e244a798f890e171b4e"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi-env.cmd",
+   "license": "Apache-2.0",
+   "sha256": "30d1fb6760fb9b160a71fb4db96f70255a6b6f729641b387309976d833d727f1"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi.cmd",
+   "license": "Apache-2.0",
+   "sha256": "a4900cf5ac9874f0b3855a728ac0691deca87cd06499f2d3e82e47b33e45d9a6"
+  },
+  {
+   "repo": "apache/nifi",
+   "commit": "828033ca94c732f65aed84cd20359e972e6fa644",
+   "path": "nifi-registry/nifi-registry-core/nifi-registry-resources/src/main/resources/bin/dump-nifi-registry.bat",
+   "license": "Apache-2.0",
+   "sha256": "4cb4bf36c21edc93755a0c590eeb5310276323c66e3db72dcdec1af8d74faae0"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+<idea-plugin url="https://gmmhub.net/products/batch-cmd-jetbrains">
+    <id>net.gmmhub.batch</id>
+    <name>Batch &amp; CMD Script Support (GMM)</name>
+    <vendor email="me@juanchi.dev" url="https://gmmhub.net/products/batch-cmd-jetbrains">GMM Software Solutions</vendor>
+
+    <description><![CDATA[
+    Windows Batch (<code>.bat</code>) and CMD (<code>.cmd</code>) language support for IntelliJ IDEA, PyCharm, WebStorm,
+    Rider, CLion, GoLand and every other JetBrains IDE. Free and open source: every feature is included, no paid tier.
+    <br/><br/>
+    <b>Editor</b>
+    <ul>
+      <li>Error-tolerant parser that reads scripts the way <code>cmd.exe</code> does: keywords only where a command starts,
+          <code>)</code> only closes an open block, a lone <code>:</code> never breaks the rest of the file.</li>
+      <li>Highlighting with its own colour page: keywords, internal and external commands, labels, <code>%VAR%</code>,
+          <code>!VAR!</code>, <code>%~dp0</code>, <code>%%i</code>, <code>%VAR:~0,4%</code>, escapes, redirections and options.</li>
+      <li><code>Ctrl+/</code> comments with <code>rem</code>, brace matching, folding of blocks and label sections, Structure view of labels.</li>
+      <li>Completion for commands, labels after <code>goto</code>/<code>call</code> and variables after <code>%</code> or <code>!</code>.</li>
+      <li>Quick documentation (<code>Ctrl+Q</code>) for internal commands, <code>for /f</code> options, <code>if</code>, <code>set /a</code>,
+          <code>set /p</code>, <code>%~</code> modifiers, dynamic variables and tools such as <code>robocopy</code>.</li>
+    </ul>
+    <b>Navigation and refactoring</b>
+    <ul>
+      <li>Go to definition, Find Usages and Rename for labels and variables (case-insensitive, all <code>set</code>s renamed together).</li>
+      <li><code>call tools\build.cmd</code> and <code>"%~dp0setup.bat"</code> open the referenced script.</li>
+    </ul>
+    <b>Inspections with quick fixes</b>
+    <ul>
+      <li>Missing, unused and duplicate labels; <code>!VAR!</code> without <code>EnableDelayedExpansion</code>.</li>
+      <li><code>%VAR%</code> and <code>%ERRORLEVEL%</code> read in the block that changes them; single <code>%i</code> in a loop.</li>
+      <li><code>set NAME = value</code>; <code>::</code> comments that break blocks; unquoted <code>if</code> comparisons.</li>
+      <li><code>npm</code>, <code>mvn</code>, <code>gradlew</code> or another batch file started without <code>call</code>.</li>
+      <li>LF line endings that make <code>goto</code> miss labels; UTF-8 text without <code>chcp 65001</code>; byte order marks.</li>
+      <li>User input from <code>set /p</code> expanded unsafely (command injection, the BatBadBut class).</li>
+      <li>Deprecated <code>wmic</code>, <code>cacls</code> and VBScript; variables that look like typos.</li>
+    </ul>
+    <b>Running</b>
+    <ul>
+      <li>Run configuration and gutter Run button: arguments, working directory, environment, output in the console's code page
+          (no garbled text), terminal emulation for <code>set /p</code>, <code>pause</code>, colours and <code>Ctrl+C</code>.
+          Running needs Windows; editing works everywhere.</li>
+    </ul>
+    <b>Extras</b>
+    <ul>
+      <li><i>Show the line as cmd.exe expands it</i> (<code>Alt+Enter</code>): <code>%~dp0</code> and variables set earlier, substituted.</li>
+      <li>Optional <a href="https://github.com/BatchLang/Blinter">Blinter</a> findings in the editor when it is installed (not bundled).</li>
+      <li>Live templates (<code>header</code>, <code>forf</code>, <code>forin</code>, <code>iferr</code>, <code>sub</code>, <code>args</code>,
+          <code>elevate</code>, <code>input</code>…) and <i>File | New | Batch Script</i> with CRLF line endings.</li>
+    </ul>
+    Documentation and issues: <a href="https://github.com/JuanTorchia/gmm-batch-jetbrains">GitHub</a>.
+    <br/><br/>
+    Keywords: Batch, CMD, bat, cmd.exe, Windows, command prompt, script, shell, lint.
+    ]]></description>
+
+    <change-notes><![CDATA[
+    <b>0.1.0</b>
+    <ul>
+      <li>First release: parser, highlighting, navigation, rename, 15 inspections with quick fixes, quick documentation,
+          run configuration, live templates, Blinter integration and the expanded-line preview.</li>
+    </ul>
+    ]]></change-notes>
+
+    <category>Languages</category>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType name="Batch/CMD" language="GmmBatch" implementationClass="net.gmmhub.batch.lang.BatchFileType"
+                  fieldName="INSTANCE" extensions="bat;cmd"/>
+        <lang.parserDefinition language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchParserDefinition"/>
+        <lang.syntaxHighlighterFactory language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchSyntaxHighlighterFactory"/>
+        <colorSettingsPage implementation="net.gmmhub.batch.editor.BatchColorSettingsPage"/>
+        <lang.commenter language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchCommenter"/>
+        <lang.braceMatcher language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchBraceMatcher"/>
+        <lang.foldingBuilder language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchFoldingBuilder"/>
+        <lang.findUsagesProvider language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchFindUsagesProvider"/>
+        <lang.refactoringSupport language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchRefactoringSupportProvider"/>
+        <renamePsiElementProcessor implementation="net.gmmhub.batch.editor.BatchVariableRenameProcessor"/>
+        <lang.psiStructureViewFactory language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchStructureViewFactory"/>
+        <lang.documentationProvider language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchDocumentationProvider"/>
+        <completion.contributor language="GmmBatch" implementationClass="net.gmmhub.batch.editor.BatchCompletionContributor"/>
+
+        <localInspection language="GmmBatch" shortName="BatchUndefinedLabel" displayName="Label does not exist" groupName="Batch/CMD" enabledByDefault="true" level="ERROR" implementationClass="net.gmmhub.batch.inspections.BatchUndefinedLabelInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchUnusedLabel" displayName="Unused label" groupName="Batch/CMD" enabledByDefault="true" level="WEAK WARNING" implementationClass="net.gmmhub.batch.inspections.BatchUnusedLabelInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchDuplicateLabel" displayName="Duplicate label" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchDuplicateLabelInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchDelayedExpansionDisabled" displayName="!VAR! without delayed expansion" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchDelayedExpansionDisabledInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchStaleExpansion" displayName="%VAR% read in the block that sets it" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchStaleExpansionInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchSinglePercentLoopVariable" displayName="Loop variable with a single %" groupName="Batch/CMD" enabledByDefault="true" level="ERROR" implementationClass="net.gmmhub.batch.inspections.BatchSinglePercentLoopVariableInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchSpacesAroundAssignment" displayName="Spaces around = in set" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchSpacesAroundAssignmentInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchColonCommentInBlock" displayName="::-comment that breaks a block" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchColonCommentInBlockInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchMissingCall" displayName="Batch file started without call" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchMissingCallInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchInputInjection" displayName="User input expanded with %VAR%" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchInputInjectionInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchDeprecatedTool" displayName="Deprecated Windows tool" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchDeprecatedToolInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchVariableTypo" displayName="Variable that looks like a typo" groupName="Batch/CMD" enabledByDefault="true" level="WEAK WARNING" implementationClass="net.gmmhub.batch.inspections.BatchVariableTypoInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchUnquotedComparison" displayName="Unquoted comparison" groupName="Batch/CMD" enabledByDefault="true" level="WEAK WARNING" implementationClass="net.gmmhub.batch.inspections.BatchUnquotedComparisonInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchLineEndings" displayName="LF line endings" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchLineEndingsInspection"/>
+        <localInspection language="GmmBatch" shortName="BatchEncoding" displayName="Encoding pitfalls" groupName="Batch/CMD" enabledByDefault="true" level="WARNING" implementationClass="net.gmmhub.batch.inspections.BatchEncodingInspection"/>
+
+        <externalAnnotator language="GmmBatch" implementationClass="net.gmmhub.batch.tools.BlinterAnnotator"/>
+        <intentionAction>
+            <language>GmmBatch</language>
+            <className>net.gmmhub.batch.tools.BatchExpandLineIntention</className>
+            <category>Batch/CMD</category>
+        </intentionAction>
+
+        <configurationType implementation="net.gmmhub.batch.run.BatchRunConfigurationType"/>
+        <runConfigurationProducer implementation="net.gmmhub.batch.run.BatchRunConfigurationProducer"/>
+        <runLineMarkerContributor language="GmmBatch" implementationClass="net.gmmhub.batch.run.BatchRunLineMarkerContributor"/>
+
+        <defaultLiveTemplates file="/liveTemplates/Batch.xml"/>
+        <liveTemplateContext contextId="GMM_BATCH" implementation="net.gmmhub.batch.tools.BatchTemplateContextType"/>
+        <internalFileTemplate name="Batch Script.cmd"/>
+        <internalFileTemplate name="Batch Script.bat"/>
+
+        <applicationService serviceImplementation="net.gmmhub.batch.tools.BatchSettings"/>
+        <applicationConfigurable parentId="language" instance="net.gmmhub.batch.tools.BatchConfigurable"
+                                 id="net.gmmhub.batch.settings" displayName="Batch/CMD"/>
+    </extensions>
+
+    <actions>
+        <action id="net.gmmhub.batch.NewBatchScript" class="net.gmmhub.batch.tools.NewBatchScriptAction">
+            <add-to-group group-id="NewGroup" anchor="after" relative-to-action="NewFile"/>
+        </action>
+    </actions>
+</idea-plugin>

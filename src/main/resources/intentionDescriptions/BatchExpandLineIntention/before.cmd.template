@@ -1,0 +1,2 @@
+set "OUT=%~dp0build"
+<spot>echo Output goes to %OUT%\app.zip</spot>

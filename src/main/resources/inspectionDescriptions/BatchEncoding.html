@@ -1,0 +1,5 @@
+<html><body>
+cmd.exe reads a script in the console code page (437 or 850 on most PCs), not UTF-8, and does not understand a byte order mark. Non-ASCII text in a UTF-8 script needs <code>chcp 65001 &gt;nul</code> first; a BOM breaks the first line.
+<p>Example:</p>
+<pre><code>cd &quot;C:\Café&quot;</code></pre>
+</body></html>

@@ -1,0 +1,95 @@
+name: JetBrains Marketplace Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to publish
+        required: true
+        type: string
+      first_upload_completed:
+        description: Skip Marketplace upload after the required first manual upload
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jetbrains-marketplace-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish to JetBrains Marketplace
+    runs-on: ubuntu-latest
+    environment: jetbrains-marketplace
+    env:
+      RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.event.release.tag_name }}
+    steps:
+      - name: Validate release tag
+        shell: bash
+        run: |
+          tag="$RELEASE_TAG"
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "Release tag must match vX.Y.Z or vX.Y.Z-suffix. Got: $tag" >&2
+            exit 1
+          fi
+          echo "PLUGIN_VERSION=${tag#v}" >> "$GITHUB_ENV"
+          echo "RELEASE_TAG=$tag" >> "$GITHUB_ENV"
+
+      - name: Free disk space for the Plugin Verifier IDEs
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+
+      - name: Fetch Sources
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.RELEASE_TAG }}
+
+      - name: Setup Java
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: 'zulu'
+          java-version: '21'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          # No shared Gradle cache in the job that holds the signing and publishing secrets.
+          cache-disabled: true
+
+      - name: Validate release candidate
+        run: |
+          chmod +x gradlew
+          ./gradlew build verifyPlugin --no-daemon --stacktrace -PpluginVersion=$PLUGIN_VERSION
+
+      - name: Sign plugin
+        env:
+          CERTIFICATE_CHAIN: ${{ secrets.CERTIFICATE_CHAIN }}
+          PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}
+          PRIVATE_KEY_PASSWORD: ${{ secrets.PRIVATE_KEY_PASSWORD }}
+        run: |
+          ./gradlew signPlugin --no-daemon --stacktrace -PpluginVersion=$PLUGIN_VERSION
+
+      - name: Publish plugin
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.first_upload_completed) }}
+        env:
+          PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
+          CERTIFICATE_CHAIN: ${{ secrets.CERTIFICATE_CHAIN }}
+          PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}
+          PRIVATE_KEY_PASSWORD: ${{ secrets.PRIVATE_KEY_PASSWORD }}
+        run: |
+          ./gradlew publishPlugin --no-daemon --stacktrace -PpluginVersion=$PLUGIN_VERSION
+
+      - name: Record completed first upload
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.first_upload_completed }}
+        run: echo "The signed first version was uploaded through the Marketplace form."
+
+      - name: Attach plugin ZIP to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "$RELEASE_TAG" build/distributions/*-signed.zip --clobber

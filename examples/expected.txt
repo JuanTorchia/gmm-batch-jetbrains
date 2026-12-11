@@ -1,0 +1,12 @@
+classic-mistakes.cmd:3: 'set TARGET =' creates a variable named "TARGET " (with the space): %TARGET% stays empty
+classic-mistakes.cmd:4: In a batch file a loop variable needs two percent signs: %%i
+classic-mistakes.cmd:5: Unquoted comparison: when %MODE% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+classic-mistakes.cmd:7: :: inside a parenthesised block breaks the block: it is the last line of the block (") was unexpected")
+classic-mistakes.cmd:9: WMIC is disabled by default on Windows 11 24H2 and removed in 25H2: use PowerShell Get-CimInstance
+delayed-expansion.cmd:6: %COUNT% is expanded when the line or block is read, before 'set COUNT' in the same block runs: it keeps the old value
+delayed-expansion.cmd:8: !COUNT! is printed literally: delayed expansion is not enabled in this script
+input-injection.cmd:4: User input from 'set /p NAME' is expanded with %NAME% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !NAME! inside quotes.
+labels.cmd:10: Label ':prepare' is defined more than once: goto and call jump to the next one after the current line
+labels.cmd:13: Label ':unused_step' is never used by goto or call
+labels.cmd:4: Label ':deploy' does not exist: cmd.exe stops with "The system cannot find the batch label specified"
+missing-call.cmd:3: 'npm (npm.cmd)' is a batch file: without 'call' this script stops after it and the following lines never run

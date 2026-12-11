@@ -1,0 +1,8 @@
+@echo off
+setlocal
+
+rem ${NAME}
+
+
+endlocal
+exit /b 0

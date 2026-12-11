@@ -1,0 +1,6 @@
+<html><body>
+A value read with <code>set /p</code> is untrusted. Expanded with <code>%VAR%</code> outside quotes, characters such as <code>&amp; | &gt;</code> in it are parsed as commands (the same class of bug as <i>BatBadBut</i>, CVE-2024-24576). <code>!VAR!</code> is expanded after parsing and is safe.
+<p>Example:</p>
+<pre><code>set /p NAME=Name: 
+echo Hello %NAME%</code></pre>
+</body></html>

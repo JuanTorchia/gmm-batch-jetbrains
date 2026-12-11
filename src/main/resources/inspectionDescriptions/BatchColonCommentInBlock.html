@@ -1,0 +1,8 @@
+<html><body>
+<code>::</code> is a label, not a comment. Inside a parenthesised block it breaks the block when it is the last line, when an empty line or another label follows, or when it contains <code>%~</code>. Use <code>rem</code>. Other uses of <code>::</code> in blocks work and are not reported.
+<p>Example:</p>
+<pre><code>if 1==1 (
+    echo one
+    :: last line
+)</code></pre>
+</body></html>

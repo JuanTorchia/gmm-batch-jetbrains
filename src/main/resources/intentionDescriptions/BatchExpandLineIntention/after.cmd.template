@@ -1,0 +1,2 @@
+set "OUT=%~dp0build"
+echo Output goes to C:\project\build\app.zip

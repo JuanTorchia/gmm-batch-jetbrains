@@ -1,0 +1,100 @@
+apache/activemq/assembly/src/release/bin/activemq-admin.bat:108: Label ':mainEnd' is never used by goto or call
+apache/activemq/assembly/src/release/bin/activemq-admin.bat:30: Label ':doneStart' is never used by goto or call
+apache/activemq/assembly/src/release/bin/activemq.bat:108: Label ':mainEnd' is never used by goto or call
+apache/activemq/assembly/src/release/bin/activemq.bat:30: Label ':doneStart' is never used by goto or call
+apache/activemq/assembly/src/release/bin/win64/InstallService.bat:39: Label ':conf' is never used by goto or call
+apache/activemq/assembly/src/release/bin/win64/InstallService.bat:48: Label ':startup' is never used by goto or call
+apache/activemq/assembly/src/release/bin/win64/UninstallService.bat:37: Label ':conf' is never used by goto or call
+apache/activemq/assembly/src/release/bin/win64/UninstallService.bat:44: Label ':startup' is never used by goto or call
+apache/ant/bootstrap.bat:114: Unquoted comparison: when %1 is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/ant/bootstrap.bat:127: Label ':winNTend' is never used by goto or call
+apache/ant/bootstrap.bat:92: Label ':winNTStart' is never used by goto or call
+apache/ant/src/script/ant.bat:129: Label ':runAnt' is never used by goto or call
+apache/ant/src/script/ant.bat:131: Label ':runAntWithClasspath' is never used by goto or call
+apache/ant/src/script/ant.bat:155: Label ':runAntWithJikesAndClasspath' is never used by goto or call
+apache/ant/src/script/ant.bat:173: Unquoted comparison: when %err100% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/ant/src/script/ant.bat:174: Unquoted comparison: when %err100% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/ant/src/script/ant.bat:176: Unquoted comparison: when %err10% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/derby/bin/derby_common.bat:53: Label ':noDerbyHome' is never used by goto or call
+apache/derby/bin/derby_common.bat:61: Label ':checkJava' is never used by goto or call
+apache/flink/flink-python/pyflink/bin/pyflink-udf-runner.bat:39: :: inside a parenthesised block breaks the block: the next line is also a label or :: comment and is run as a command
+apache/groovy/gradlew.bat:79: Label ':end' is never used by goto or call
+apache/groovy/gradlew.bat:94: Label ':omega' is never used by goto or call
+apache/groovy/src/bin/grape.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovy.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovyConsole.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovyc.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovydoc.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovylsp.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovymcp.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/groovysh.bat:25: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/java2groovy.bat:29: Label ':begin' is never used by goto or call
+apache/groovy/src/bin/startGroovy.bat:154: Label ':win9xME_args_slurp' is never used by goto or call
+apache/groovy/src/bin/startGroovy.bat:193: %_ARG% is expanded when the line or block is read, before 'set _ARG' in the same block runs: it keeps the old value
+apache/groovy/src/bin/startGroovy.bat:48: Label ':check_JAVA_HOME' is never used by goto or call
+apache/hadoop/hadoop-common-project/hadoop-common/src/main/bin/hadoop.cmd:105: Unquoted comparison: when %hadoop-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/hadoop/hadoop-common-project/hadoop-common/src/main/bin/hadoop.cmd:124: Unquoted comparison: when %hadoop-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/hadoop/hadoop-common-project/hadoop-common/src/main/bin/hadoop.cmd:141: Unquoted comparison: when %hadoop-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/hadoop/hadoop-common-project/hadoop-common/src/main/bin/hadoop.cmd:147: Unquoted comparison: when %hadoop-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/hadoop/hadoop-common-project/hadoop-common/src/main/bin/hadoop.cmd:154: Unquoted comparison: when %hadoop-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/hadoop/hadoop-hdfs-project/hadoop-hdfs/src/main/bin/hdfs-config.cmd:43: Label ':eof' is never used by goto or call
+apache/hadoop/hadoop-hdfs-project/hadoop-hdfs/src/main/bin/hdfs.cmd:54: Unquoted comparison: when %hdfs-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/hadoop/hadoop-hdfs-project/hadoop-hdfs/src/main/bin/hdfs.cmd:64: Unquoted comparison: when %hdfs-command% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/maven-wrapper/maven-wrapper-distribution/src/resources/mvnw.cmd:140: %WRAPPER_URL% is expanded when the line or block is read, before 'set WRAPPER_URL' in the same block runs: it keeps the old value
+apache/maven-wrapper/maven-wrapper-distribution/src/resources/mvnw.cmd:148: %WRAPPER_URL% is expanded when the line or block is read, before 'set WRAPPER_URL' in the same block runs: it keeps the old value
+apache/maven-wrapper/maven-wrapper-distribution/src/resources/mvnw.cmd:161: Unquoted comparison: when %WRAPPER_SHA_256_SUM% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/maven-wrapper/maven-wrapper-distribution/src/resources/only-mvnwDebug.cmd:25: '%~dp0mvnw.cmd' is a batch file: without 'call' this script stops after it and the following lines never run
+apache/maven/apache-maven/src/assembly/maven/bin/mvn.cmd:148: Label ':chkMHome' is never used by goto or call
+apache/maven/apache-maven/src/assembly/maven/bin/mvn.cmd:153: Label ':checkMCmd' is never used by goto or call
+apache/maven/apache-maven/src/assembly/maven/bin/mvn.cmd:201: Label ':init' is never used by goto or call
+apache/nifi/nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi.cmd:47: Unquoted comparison: when %RUN_COMMAND% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/nifi/nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi.cmd:50: %CREDENTIALS% is expanded when the line or block is read, before 'set CREDENTIALS' in the same block runs: it keeps the old value
+apache/nifi/nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi.cmd:51: Unquoted comparison: when %RUN_COMMAND% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/nifi/nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi.cmd:53: Unquoted comparison: when %RUN_COMMAND% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/nifi/nifi-framework-bundle/nifi-framework/nifi-resources/src/main/resources/bin/nifi.cmd:55: Unquoted comparison: when %RUN_COMMAND% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/solr/gradlew.bat:106: Label ':end' is never used by goto or call
+apache/solr/gradlew.bat:126: Label ':omega' is never used by goto or call
+apache/solr/gradlew.bat:82: %ERRORLEVEL% is expanded when the line or block is read, before '"%JAVA_EXE%" %JAVA_OPTS% "%APP_HOME%/bui' runs
+apache/solr/gradlew.bat:83: %ERRORLEVEL% is expanded when the line or block is read, before '"%JAVA_EXE%" %JAVA_OPTS% "%APP_HOME%/bui' runs
+apache/solr/gradlew.bat:95: %ERRORLEVEL% is expanded when the line or block is read, before '"%JAVA_EXE%" %JAVA_OPTS% "%APP_HOME%/bui' runs
+apache/solr/solr/bin/solr.cmd:1320: %ELAPSED% is expanded when the line or block is read, before 'set ELAPSED' in the same block runs: it keeps the old value
+apache/solr/solr/bin/solr.cmd:134: %SOLR_SSL_CLIENT_HOSTNAME_VERIFICATION% is expanded when the line or block is read, before 'set SOLR_SSL_CLIENT_HOSTNAME_VERIFICATION' in the same block runs: it keeps the old value
+apache/solr/solr/bin/solr.cmd:380: Label ':parse_start_args' is never used by goto or call
+apache/solr/solr/bin/solr.cmd:66: Unquoted comparison: when %JAVA_HOME:~-1% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/solr/solr/bin/solr.cmd:822: Label ':stop_solr' is never used by goto or call
+apache/solr/solr/cross-dc-manager/bin/cross-dc-manager.cmd:21: Label ':init' is never used by goto or call
+apache/solr/solr/cross-dc-manager/bin/cross-dc-manager.cmd:47: Unquoted comparison: when %1 is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/tomcat/bin/makebase.bat:43: Unquoted comparison: when %BASE_TGT% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/tomcat/bin/service.bat:136: Unquoted comparison: when %SERVICE_CMD% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/tomcat/bin/service.bat:137: Unquoted comparison: when %SERVICE_CMD% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+apache/tomcat/bin/service.bat:138: Unquoted comparison: when %SERVICE_CMD% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+conda/conda/conda/shell/condabin/_conda_activate.bat:63: %ERRORLEVEL% is expanded when the line or block is read, before '"%%B"' runs
+conda/conda/dev/start.bat:100: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:130: Unquoted comparison: when %_DRYRUN% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+conda/conda/dev/start.bat:138: Unquoted comparison: when %CONDA_SHLVL% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+conda/conda/dev/start.bat:166: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:169: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:172: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:178: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:181: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:203: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:207: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:344: Unquoted comparison: when %_UPDATE% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+conda/conda/dev/start.bat:353: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:355: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+conda/conda/dev/start.bat:85: User input from 'set /p _INSTALLER_TYPE' is expanded with %_INSTALLER_TYPE% outside quotes: a value such as 'x & del /q *' runs as a command. Expand it with !_INSTALLER_TYPE! inside quotes.
+dotnet/runtime/eng/native/gen-buildsys.cmd:9: Unquoted comparison: when %1 is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+dotnet/runtime/eng/native/init-vs-env.cmd:77: %ERRORLEVEL% is expanded when the line or block is read, before '"%VCINSTALLDIR%Auxiliary\Build\vcvarsall' runs
+dotnet/runtime/eng/testing/AndroidRunnerTemplate.cmd:28: :: inside a parenthesised block breaks the block: the next line is also a label or :: comment and is run as a command
+dotnet/runtime/eng/testing/AndroidRunnerTemplate.cmd:45: Label ':NORMALIZEPATH' is never used by goto or call
+gradle/gradle/.teamcity/mvnw.cmd:141: %DOWNLOAD_URL% is expanded when the line or block is read, before 'set DOWNLOAD_URL' in the same block runs: it keeps the old value
+gradle/gradle/.teamcity/mvnw.cmd:149: %DOWNLOAD_URL% is expanded when the line or block is read, before 'set DOWNLOAD_URL' in the same block runs: it keeps the old value
+python/cpython/Lib/venv/scripts/nt/activate.bat:28: Label ':END' is never used by goto or call
+python/cpython/Lib/venv/scripts/nt/deactivate.bat:20: Label ':END' is never used by goto or call
+sbt/sbt/launcher-package/bin/coursier.bat:62: Unquoted comparison: when %1 is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+sbt/sbt/launcher-package/bin/coursier.bat:75: Label ':runm2' is never used by goto or call
+sbt/sbt/launcher-package/src/universal/bin/sbt.bat:1185: %ERRORLEVEL% is expanded when the line or block is read, before 'where robocopy >nul 2>nul' runs
+scala/scala/test/files/jvm/mkLibNatives.bat:18: Unquoted comparison: when %DEBUG% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+scala/scala/test/files/jvm/mkLibNatives.bat:46: Unquoted comparison: when %DEBUG% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+scala/scala/test/files/jvm/mkLibNatives.bat:49: Unquoted comparison: when %DEBUG% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.
+scala/scala/test/files/jvm/mkLibNatives.bat:52: Unquoted comparison: when %DEBUG% is empty or has spaces, 'if' fails with a syntax error. Quote both sides.

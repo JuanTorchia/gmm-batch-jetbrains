@@ -1,0 +1,6 @@
+<html><body>
+<code>!VAR!</code> is only expanded after <code>setlocal EnableDelayedExpansion</code> (or <code>cmd /v:on</code>); otherwise the exclamation marks and the name are printed literally. Reported only for variables the script sets or well-known variables.
+<p>Example:</p>
+<pre><code>set COUNT=1
+echo !COUNT!</code></pre>
+</body></html>

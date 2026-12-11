@@ -1,0 +1,5 @@
+<html><body>
+<code>if %VAR%==x</code> becomes <code>if ==x</code> when the variable is empty, which is a syntax error, and breaks when the value has spaces. Quote both sides: <code>if "%VAR%"=="x"</code>.
+<p>Example:</p>
+<pre><code>if %MODE%==release echo yes</code></pre>
+</body></html>
