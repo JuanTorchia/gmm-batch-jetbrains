@@ -117,8 +117,8 @@ intellijPlatform {
                 create(IntelliJPlatformType.IntellijIdea, "2026.1.4")
                 create(IntelliJPlatformType.IntellijIdea, "2026.2.3")
                 create(IntelliJPlatformType.IntellijIdea, "2026.3")
-                // 2026.3.2, latest stable as of 2026-12-10; keep an explicit build for reproducible verification.
-                create(IntelliJPlatformType.IntellijIdea, "263.9005.22")
+                // 2026.3.1, latest stable as of 2026-12-13; keep an explicit build for reproducible verification.
+                create(IntelliJPlatformType.IntellijIdea, "263.8311.190")
                 create(IntelliJPlatformType.PyCharm, "2026.3.1")
             }
         }
