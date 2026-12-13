@@ -4,6 +4,8 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## Unreleased
 
+- Run the Plugin Verifier against IntelliJ IDEA 2026.3.1 (263.8311.190).
+
 ## 0.1.0 — 2026-12-11
 
 - Native Kotlin lexer and parser for `.bat` and `.cmd` that follow `cmd.exe` rules, with highlighting and a colour settings page.
