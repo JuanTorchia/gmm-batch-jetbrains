@@ -2,8 +2,11 @@
 
 All notable changes are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 0.2.0 — 2026-12-13
 
+- Add **Help › Batch & CMD Script Support: Star on GitHub / Report Issue**, which opens the repository, issues, discussions or Marketplace reviews.
+- Add a one-time rating notification (Rate, Star on GitHub, Later, Don't ask again). It appears only after five days of saving Batch/CMD scripts over at least two weeks, never in the first session, at most twice, and makes no network calls.
+- Point the plugin and vendor URLs to the GitHub repository.
 - Run the Plugin Verifier against IntelliJ IDEA 2026.3.1 (263.8311.190).
 
 ## 0.1.0 — 2026-12-11

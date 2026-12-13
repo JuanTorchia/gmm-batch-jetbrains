@@ -1,9 +1,11 @@
-<idea-plugin url="https://gmmhub.net/products/batch-cmd-jetbrains">
+<idea-plugin url="https://github.com/JuanTorchia/gmm-batch-jetbrains">
     <id>net.gmmhub.batch</id>
     <name>Batch &amp; CMD Script Support (GMM)</name>
-    <vendor email="me@juanchi.dev" url="https://gmmhub.net/products/batch-cmd-jetbrains">GMM Software Solutions</vendor>
+    <vendor email="me@juanchi.dev" url="https://github.com/JuanTorchia/gmm-batch-jetbrains">GMM Software Solutions</vendor>
 
     <description><![CDATA[
+    Open source on <a href="https://github.com/JuanTorchia/gmm-batch-jetbrains">GitHub</a>. If it helps you, a star helps others find it.
+    <br/><br/>
     Windows Batch (<code>.bat</code>) and CMD (<code>.cmd</code>) language support for IntelliJ IDEA, PyCharm, WebStorm,
     Rider, CLion, GoLand and every other JetBrains IDE. Free and open source: every feature is included, no paid tier.
     <br/><br/>
@@ -52,6 +54,12 @@
     ]]></description>
 
     <change-notes><![CDATA[
+    <b>0.2.0</b>
+    <ul>
+      <li><i>Help | Batch &amp; CMD Script Support: Star on GitHub / Report Issue</i> opens the repository, issues or discussions.</li>
+      <li>After two weeks and five days of saving Batch/CMD scripts, a single notification asks for a rating or a GitHub star,
+          with <i>Later</i> and <i>Don't ask again</i>. It never shows in the first session and makes no network calls.</li>
+    </ul>
     <b>0.1.0</b>
     <ul>
       <li>First release: parser, highlighting, navigation, rename, 15 inspections with quick fixes, quick documentation,
@@ -112,11 +120,22 @@
         <internalFileTemplate name="Batch Script.bat"/>
 
         <applicationService serviceImplementation="net.gmmhub.batch.tools.BatchSettings"/>
+        <notificationGroup id="Batch/CMD Script Support" displayType="BALLOON"/>
         <applicationConfigurable parentId="language" instance="net.gmmhub.batch.tools.BatchConfigurable"
                                  id="net.gmmhub.batch.settings" displayName="Batch/CMD"/>
     </extensions>
 
+    <applicationListeners>
+        <listener class="net.gmmhub.batch.rating.RatingPromptSaveListener"
+                  topic="com.intellij.openapi.fileEditor.FileDocumentManagerListener"/>
+    </applicationListeners>
+
     <actions>
+        <action id="net.gmmhub.batch.GitHubLinks" class="net.gmmhub.batch.rating.GitHubLinksAction"
+                text="Batch &amp; CMD Script Support: Star on GitHub / Report Issue"
+                description="Open the plugin's GitHub repository, issues or discussions">
+            <add-to-group group-id="HelpMenu" anchor="last"/>
+        </action>
         <action id="net.gmmhub.batch.NewBatchScript" class="net.gmmhub.batch.tools.NewBatchScriptAction">
             <add-to-group group-id="NewGroup" anchor="after" relative-to-action="NewFile"/>
         </action>

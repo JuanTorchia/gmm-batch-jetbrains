@@ -3,6 +3,7 @@
 [![JetBrains Plugin](https://img.shields.io/jetbrains/plugin/v/37277?logo=jetbrains)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/37277)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-)
 [![Rating](https://img.shields.io/jetbrains/plugin/r/rating/37277)](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-/reviews)
+[![GitHub stars](https://img.shields.io/github/stars/JuanTorchia/gmm-batch-jetbrains?style=social)](https://github.com/JuanTorchia/gmm-batch-jetbrains)
 [![Build](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml/badge.svg)](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml)
 [![CodeQL](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/codeql.yml/badge.svg)](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/codeql.yml)
 [![License](https://img.shields.io/github/license/JuanTorchia/gmm-batch-jetbrains)](LICENSE)
@@ -20,6 +21,8 @@ The two most downloaded Batch plugins on the Marketplace (4.3 million downloads 
 - **From the IDE**: open **Settings › Plugins › Marketplace**, search for **Batch & CMD Script Support (GMM)** and click **Install**.
 - **From the web**: [JetBrains Marketplace, plugin 37277](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-) (use **Install to IDE**).
 - **From disk**: download the ZIP from [GitHub Releases](https://github.com/JuanTorchia/gmm-batch-jetbrains/releases) and use **Settings › Plugins › ⚙ › Install Plugin from Disk**.
+
+Open source on GitHub. If it helps you, a [star](https://github.com/JuanTorchia/gmm-batch-jetbrains) helps others find it. Questions and bugs: [issues](https://github.com/JuanTorchia/gmm-batch-jetbrains/issues) or **Help › Batch & CMD Script Support: Star on GitHub / Report Issue** in the IDE.
 
 More about the product: [GMM Hub product page](https://gmmhub.net/products/batch-cmd-jetbrains?utm_source=github&utm_medium=readme&utm_campaign=batch-jetbrains).
 
