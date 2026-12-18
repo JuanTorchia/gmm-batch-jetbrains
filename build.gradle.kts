@@ -8,7 +8,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 // Security alignment of build-only dependencies; plugin runtime libraries are unchanged.
 buildscript {
     dependencies {
-        classpath(platform("com.fasterxml.jackson:jackson-bom:2.23.0"))
+        classpath(platform("com.fasterxml.jackson:jackson-bom:2.23.1"))
         classpath("org.jsoup:jsoup:1.24.1")
     }
 }
