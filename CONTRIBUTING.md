@@ -17,7 +17,7 @@ You need:
 - **Python 3** on `PATH` as `python3`: the tests download the real-world corpus with `scripts/fetch-corpus.py`.
 - Git, and optionally IntelliJ IDEA (Community is enough) to work on the code. Open the folder as a Gradle project.
 
-No secrets or accounts are needed to build, test or verify the plugin. Signing and publishing happen only in the release workflow.
+No secrets or accounts are needed to build, test or verify the plugin. Publishing happens only in the release workflow.
 
 | Task | What it does |
 |---|---|
@@ -127,7 +127,8 @@ Example: an inspection that reports `if errorlevel 0`, which is always true.
 5. **Describe it** in `src/main/resources/inspectionDescriptions/<shortName>.html`: one or two sentences on why it matters and a short example. The file name must match the `shortName`.
 6. **Add it to `BatchInspectionsTest.ALL`** so the examples and corpus tests run it.
 7. **Run the corpus test**, regenerate `expected-findings.txt` and review every new line as described above.
-8. **Document it**: add a row to the inspections table in the [README](README.md) and a line under *Unreleased* in the [CHANGELOG](CHANGELOG.md).
+8. **Document it**: add a row to the inspections table in the [README](README.md) and a line under
+   [Next release](CHANGELOG.md#next-release) in the changelog.
 
 ## Adding a quick documentation entry, step by step
 
@@ -163,18 +164,20 @@ Quick documentation (`Ctrl+Q`) comes from the `Doc` entries in `src/main/kotlin/
 - Fill in the pull request template. Link the issue (`Fixes #12`). List new or removed corpus findings and why they are right.
 - CI must be green: build, tests (examples and corpus), Plugin Verifier, dependency security scan and CodeQL. Pull requests from forks run the same checks;
   they need no secrets, and a maintainer approves the first run of a new contributor.
-- Update the README, the inspection description and the CHANGELOG when user-facing behaviour changes.
+- Update the README, the inspection description and [Next release](CHANGELOG.md#next-release) when user-facing behaviour changes.
 - Do not include secrets, internal hostnames or private paths in samples, tests or issues.
 
 ## Releases
 
-Releases are cut by the maintainer:
+Releases are cut by the maintainer under the [release policy](RELEASE_POLICY.md):
 
-1. Move the *Unreleased* entries in `CHANGELOG.md` under the new version and update `<change-notes>` in `plugin.xml`.
+1. Move the [Next release](CHANGELOG.md#next-release) entries under the new version and update `<change-notes>` in `plugin.xml`.
 2. Merge to `main` with green CI.
-3. Publish a GitHub Release with a tag `vX.Y.Z`. The [JetBrains Marketplace Release](.github/workflows/jetbrains-marketplace-release.yml) workflow
-   builds that tag with `-PpluginVersion=X.Y.Z`, runs the tests and the Plugin Verifier, signs the plugin, publishes it to the Marketplace
-   and attaches the signed ZIP to the release. It runs in the `jetbrains-marketplace` environment, the only place that holds the signing and publishing secrets.
-4. JetBrains reviews each new version before it appears on the [Marketplace](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-).
+3. Review the build, tests, corpus, Plugin Verifier and security evidence for the exact candidate commit.
+4. Publish a GitHub Release with a tag `vX.Y.Z`. The
+   [JetBrains Marketplace Release](.github/workflows/jetbrains-marketplace-release.yml) workflow builds that tag with
+   `-PpluginVersion=X.Y.Z`, reruns the tests and Plugin Verifier, publishes it to the Marketplace and attaches the
+   resulting ZIP to the release.
+5. JetBrains reviews each new version before it appears on the [Marketplace](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-).
 
 Versions follow [Semantic Versioning](https://semver.org/): new inspections and features bump the minor version, fixes the patch version.

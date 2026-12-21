@@ -26,6 +26,24 @@ Open source on GitHub. If it helps you, a [star](https://github.com/JuanTorchia/
 
 More about the product: [GMM Hub product page](https://gmmhub.net/products/batch-cmd-jetbrains?utm_source=github&utm_medium=readme&utm_campaign=batch-jetbrains).
 
+## Release quality and cadence
+
+Completed changes accumulate on `main` and under [Next release](CHANGELOG.md#next-release). Stable releases are
+limited to at most one per week, scheduled for Monday. Only a CVE remediation or a critical crash fix may bypass
+that schedule. This project does not currently have a JetBrains Marketplace EAP channel configured.
+
+Every release candidate must have green [Build](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/build.yml)
+and [CodeQL](https://github.com/JuanTorchia/gmm-batch-jetbrains/actions/workflows/codeql.yml) checks for its exact commit.
+The Build check covers the Gradle build, unit and fixture tests, examples, the pinned real-world corpus, plugin
+assembly, Plugin Verifier, and the resolved-dependency security gate. See the [release policy](RELEASE_POLICY.md)
+for the full gates and supported commands, and [dependency health](DEPENDENCY_HEALTH.md) for the security scan's
+scope and limits.
+
+The current public release is [v0.2.0](https://github.com/JuanTorchia/gmm-batch-jetbrains/releases/tag/v0.2.0),
+which is available on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-).
+Contributions follow [CONTRIBUTING.md](CONTRIBUTING.md); suspected vulnerabilities use the private process in
+[SECURITY.md](SECURITY.md).
+
 ## Compatibility
 
 | | |
