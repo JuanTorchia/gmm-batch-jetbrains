@@ -4,10 +4,10 @@
     <vendor email="me@juanchi.dev" url="https://github.com/JuanTorchia/gmm-batch-jetbrains">GMM Software Solutions</vendor>
 
     <description><![CDATA[
-    Open source on <a href="https://github.com/JuanTorchia/gmm-batch-jetbrains">GitHub</a>. If it helps you, a star helps others find it.
-    <br/><br/>
     Windows Batch (<code>.bat</code>) and CMD (<code>.cmd</code>) language support for IntelliJ IDEA, PyCharm, WebStorm,
     Rider, CLion, GoLand and every other JetBrains IDE. Free and open source: every feature is included, no paid tier.
+    <br/><br/>
+    Open source on <a href="https://github.com/JuanTorchia/gmm-batch-jetbrains">GitHub</a>. If it helps you, a star helps others find it.
     <br/><br/>
     <b>Editor</b>
     <ul>

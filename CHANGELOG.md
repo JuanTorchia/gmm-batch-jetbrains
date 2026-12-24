@@ -5,6 +5,7 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 ## Next release
 
 - Document the stable release cadence, candidate gates, supported validation commands and dependency health evidence.
+- Start the Marketplace description with what the plugin does; the open source and star line now follows it.
 
 ## 0.2.0 — 2026-12-13
 
