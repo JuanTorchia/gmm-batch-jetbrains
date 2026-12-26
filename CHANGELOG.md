@@ -6,6 +6,7 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 - Document the stable release cadence, candidate gates, supported validation commands and dependency health evidence.
 - Start the Marketplace description with what the plugin does; the open source and star line now follows it.
+- New plugin icon, part of the shared GMM icon set.
 
 ## 0.2.0 — 2026-12-13
 
