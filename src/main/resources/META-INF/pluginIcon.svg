@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 256 256">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7f3fbf"/><stop offset="1" stop-color="#2e7d9e"/></linearGradient></defs>
-  <rect width="256" height="256" rx="48" fill="#151924"/>
-  <rect x="36" y="52" width="184" height="152" rx="18" fill="url(#g)"/>
-  <rect x="36" y="52" width="184" height="30" rx="15" fill="#0f1320" opacity="0.55"/>
-  <circle cx="58" cy="67" r="6" fill="#8ce6ff"/>
-  <path d="M68 112l34 26-34 26" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M118 172h62" stroke="#8ce6ff" stroke-width="16" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 128 128" role="img"><title>Batch &amp; CMD for JetBrains</title><path d="M31 11h66l20 20v15h-7c-9 0-14 7-14 18s5 18 14 18h7v15l-20 20H31L11 97V82h7c9 0 14-7 14-18s-5-18-14-18h-7V31Z" fill="none" stroke="#7361E5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="#7361E5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="m38 43 22 21-22 21M64 85h28"/></g></svg>
